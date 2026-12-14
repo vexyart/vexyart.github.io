@@ -2,6 +2,6 @@ When pressed, this function fills the defined contours with the currently select
 
 ![image.png](../media/doc360/Images/image-6PCV9C7D.png){width="300"}
 
-|  solid: off | solid: on  | 
-| --- | --- |
-|![image.png](../media/doc360/Images/image-4H6OJ1O3.png){width="300"}|![image.png](../media/external/cdn.document360.io/image-IIAX4OU2.png){width="300"}|
+| solid: off                                                           | solid: on                                                                          |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| ![image.png](../media/doc360/Images/image-4H6OJ1O3.png){width="300"} | ![image.png](../media/external/cdn.document360.io/image-IIAX4OU2.png){width="300"} |

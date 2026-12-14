@@ -24,15 +24,16 @@ The help content lives in a private FlumProject bundle, not in this repo. One
 command turns that bundle into the two portals and drops them into `docs/`:
 
 ```bash
-./deploy.sh
+./deploy.sh [path-to-complete.flumproj.zip]
 ```
 
 Under the hood `deploy.sh` runs three steps:
 
 1. `flumproj2md` unpacks the private `.flumproj.zip` into Zensical and
    ProperDocs source projects under `src_docs/`.
-2. `zensical build` compiles `src_docs/zen/` into `docs/lines-zen/`.
-3. `properdocs build` compiles `src_docs/prd/` into `docs/lines-prd/`.
+1. `zensical build` compiles `src_docs/zen/` into `docs/lines-zen/`.
+1. The generated `build.sh` runs ProperDocs with the configured plugins and
+   compiles `src_docs/prd/` into `docs/lines-prd/`.
 
 `flumproj2md` is a thin wrapper around the Node exporter in
 `kb-platform-exporters/` (see its own README for the CLI). `flumproj2single` is
@@ -42,12 +43,17 @@ the companion that flattens a project into one Markdown file.
 
 The build is reproducible only with the private inputs in place:
 
-- `private/vexy-lines-*.flumproj.zip` — the help content bundle.
-- `private/kb-platform/apps/admin/` — the Node monorepo whose `node_modules`
-  the exporter resolves against.
+- `private/vexy-lines-*.flumproj.zip` — the complete help content bundle.
+- Run `npm ci --prefix kb-platform-exporters` once for the standalone exporter.
 - The `zensical` and `properdocs` CLIs, and Node with `--experimental-strip-types`.
 
-Everything under `private/` is git-ignored. Without it, `docs/` cannot be
+The default input is `private/vexy-lines-20260528-1720-restored.flumproj.zip`.
+It retains the original articles and adds 223 missing images recovered from the
+matching static export's Cloudinary URLs. The original ZIP is retained unchanged;
+the restored archive includes a recovery manifest with source URLs and hashes.
+Pass another complete bundle as the first argument when refreshing the content.
+
+Everything under `private/` is git-ignored. Without the source bundle, `docs/` cannot be
 regenerated — which is why the built site is committed. Continuous integration
 validates that committed output rather than rebuilding it.
 
@@ -60,4 +66,3 @@ validates that committed output rather than rebuilding it.
 ## License
 
 See [LICENSE](LICENSE).
-

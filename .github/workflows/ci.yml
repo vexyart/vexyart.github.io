@@ -1,24 +1,35 @@
 # this_file: .github/workflows/ci.yml
 name: CI
-
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
-
 # The site is built from a private source bundle (private/*.flumproj.zip plus
 # the private kb-platform monorepo) that is not part of this repository, so CI
 # cannot regenerate docs/. Instead it validates the committed, deployed output:
 # GitHub Pages serves this repo straight from docs/, so a broken docs/ is a
 # broken site.
 jobs:
+  test-exporters:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: kb-platform-exporters
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: kb-platform-exporters/package-lock.json
+      - run: npm ci
+      - run: npm test
   validate-site:
     name: Validate published site
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - name: Check required Pages files exist
         run: |
           set -euo pipefail
@@ -30,7 +41,6 @@ jobs:
             fi
           done
           echo "CNAME points at: $(cat docs/CNAME)"
-
       - name: Check the site is non-empty
         run: |
           set -euo pipefail
@@ -40,7 +50,6 @@ jobs:
             echo "::error::docs/ contains no HTML pages"
             exit 1
           fi
-
       - name: Check the landing page for broken internal links
         uses: lycheeverse/lychee-action@v2
         with:

@@ -2,23 +2,23 @@ The Mesh property of the layer provides an advanced level of flexibility by allo
 
 The following predefined mesh shapes are available:
 
-![mesh-rect.svg](../media/doc360/Images/mesh-rect.svg)&nbsp;&nbsp;Rectangle
-![mesh-donut.svg](../media/doc360/Images/mesh-donut.svg)&nbsp;&nbsp;Donut
-![mesh-rising-wave.svg](../media/doc360/Images/mesh-rising-wave.svg)&nbsp;&nbsp;Rising wave
-![mesh-falling-wave.svg](../media/doc360/Images/mesh-falling-wave.svg)&nbsp;&nbsp;Falling wave
-![mesh-rising-ribbon.svg](../media/doc360/Images/mesh-rising-ribbon.svg)&nbsp;&nbsp;Rising ribbon
-![mesh-falling-ribbon.svg](../media/doc360/Images/mesh-falling-ribbon.svg)&nbsp;&nbsp;Falling ribbon
+![mesh-rect.svg](../media/doc360/Images/mesh-rect.svg)  Rectangle
+![mesh-donut.svg](../media/doc360/Images/mesh-donut.svg)  Donut
+![mesh-rising-wave.svg](../media/doc360/Images/mesh-rising-wave.svg)  Rising wave
+![mesh-falling-wave.svg](../media/doc360/Images/mesh-falling-wave.svg)  Falling wave
+![mesh-rising-ribbon.svg](../media/doc360/Images/mesh-rising-ribbon.svg)  Rising ribbon
+![mesh-falling-ribbon.svg](../media/doc360/Images/mesh-falling-ribbon.svg)  Falling ribbon
 
 *Note:* Meshes do not affect certain fill types such as trace, handmade, autowireframe, or scribble fills.
 
 ## Activating Mesh Mode
 
 1. Select the layer you want to work with
-2. Click the **Mesh** button in the Layers Panel toolbar
-![image.png](../media/doc360/Images/image-PM5NWXZY.png){width="218"}
-3. Choose one of the predefined mesh shapes
-4. The mesh grid appears on your layer and a toggle appears in the layer row
-![image.png](../media/doc360/Images/image-JER9NHUO.png){width="218"}
+1. Click the **Mesh** button in the Layers Panel toolbar
+   ![image.png](../media/doc360/Images/image-PM5NWXZY.png){width="218"}
+1. Choose one of the predefined mesh shapes
+1. The mesh grid appears on your layer and a toggle appears in the layer row
+   ![image.png](../media/doc360/Images/image-JER9NHUO.png){width="218"}
 
 ## Front and Back Sides
 
@@ -35,10 +35,9 @@ When a layer has Mesh mode enabled, fills can be assigned to different sides of 
 To remove a mesh from a layer:
 
 1. Select the layer with the active mesh
-2. Either:
+1. Either:
    - Navigate to **Layer → Mesh → Remove**
    - Click the mesh icon in the layer row
-![image.png](../media/doc360/Images/image-U4CIIXOL.png){width="215"}
+     ![image.png](../media/doc360/Images/image-U4CIIXOL.png){width="215"}
 
 > For detailed information about working with meshes, see the dedicated [Mesh chapter](/v1/docs/mesh-3).
-   

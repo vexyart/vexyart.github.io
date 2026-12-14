@@ -1,3 +1,5 @@
+# Group Overlay
+
 Groups in Vexy Lines can use an Overlay feature that gives you more control over how masks affect your artwork.
 
 ## How Group Overlay Works
@@ -12,7 +14,7 @@ This feature gives you precise control over which parts of your artwork are affe
 
 ![image.png](../media/doc360/Images/image-WE6SLS5R.png){width="237"}
 
->In the example above, there won't be any under-eye fillings because the Overlay property is enabled for the Eyes group.
+> In the example above, there won't be any under-eye fillings because the Overlay property is enabled for the Eyes group.
 
 ## When to Use Group Overlay
 
@@ -23,4 +25,3 @@ Group Overlay is particularly useful when:
 - You want to create cutout effects that span across your entire document
 
 To toggle the Group Overlay feature, simply select your group and use the Overlay checkbox in the Layers panel.
-

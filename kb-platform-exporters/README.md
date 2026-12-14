@@ -4,7 +4,7 @@ This directory contains standalone, client-compatible TypeScript exporters for *
 
 The exporters are designed to plug directly into the monorepo architecture of `kb-platform` and can run entirely in the browser using the client-side `ProjectExportBundle` (as defined in `api.ts`).
 
----
+______________________________________________________________________
 
 ## Output Pack Structure
 
@@ -28,21 +28,25 @@ When run, the exporters generate a standalone ZIP file containing a compile-read
 ```
 
 ### Path Refactoring Features
-* **Link Adjustments**: Image URLs (e.g. `![](/media/brand/logo.png)` or `<img src="/media/pic.png">`) are automatically refactored to relative paths (`../media/brand/logo.png` or `media/pic.png`) based on the folder depth of the article.
-* **Navigation Tree (`nav`)**: A clean `nav:` block is compiled into `mkdocs.yml` matching chapter names and order indices.
-* **Orphan (Hidden) Pages**: Articles marked as `hidden` are written to disk but excluded from the `nav` sidebar navigation, matching standard static site behavior.
 
----
+- **Link Adjustments**: Image URLs (e.g. `![](/media/brand/logo.png)` or `<img src="/media/pic.png">`) are automatically refactored to relative paths (`../media/brand/logo.png` or `media/pic.png`) based on the folder depth of the article.
+- **Navigation Tree (`nav`)**: A clean `nav:` block is compiled into `mkdocs.yml` matching chapter names and order indices.
+- **Orphan (Hidden) Pages**: Articles marked as `hidden` are written to disk but excluded from the `nav` sidebar navigation, matching standard static site behavior.
+
+______________________________________________________________________
 
 ## Integration Guide
 
 To integrate these exporters into `./private/kb-platform/`:
 
 ### Step 1: Copy Code Files
+
 Copy the following files into the admin app directory, e.g. under `apps/admin/lib/exporters/`:
-* `kb-platform-exporters/index.ts` -> `apps/admin/lib/exporters/index.ts`
+
+- `kb-platform-exporters/index.ts` -> `apps/admin/lib/exporters/index.ts`
 
 ### Step 2: Install or Link Dependencies
+
 Ensure `fflate` is installed in the target package (it is already present in `apps/admin/package.json`).
 
 ### Step 3: Update the UI (`apps/admin/components/ProjectHub.tsx`)
@@ -102,3 +106,23 @@ const handleExportToProperDocs = async (project: Project) => {
 ```
 
 Add buttons or menu options in the dashboard UI referencing these handlers to let administrators export portals with a single click.
+
+## ProperDocs plugin configuration
+
+ProperDocs exports include a pinned `build.sh` wrapper (run with `bash build.sh`),
+MaterialX search, metadata and tags, awesome-nav, and a combined print guide. The existing chapter order
+lives in `docs/.nav.yml`; `docs/.meta.yml` supplies inherited manual tags and
+`docs/topics.md` lists the tagged pages. Exporting the source again preserves
+these features, including chapter tags. Article bodies without an H1 receive
+their existing title for print-site. Print-site runs last, after navigation and metadata. Zensical keeps its existing configuration format.
+
+The `../flumproj2md` wrapper uses this package's local dependencies and accepts
+source and destination paths relative to the caller. It needs no private Node
+monorepo. Install dependencies with `npm ci` in this directory.
+
+Run the exporter regressions with Node 22 or newer:
+
+```bash
+npm ci
+npm test
+```

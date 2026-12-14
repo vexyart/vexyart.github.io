@@ -12,17 +12,17 @@ Navigate your canvas efficiently with these shortcuts:
 
 **Zooming**
 
-* {*Z*}: Zoom in toward the cursor.
-* {*X*}: Zoom out.
-* {*⌘+*} / {*⌘−*} (Mac) or {*⌃+*} / {*⌃−*} (Windows): Quick zoom.
-* {*⌘2*}: Zoom to the selected area.
-* {*⌘3*}: Fit artwork to screen.
-* {*⌥*} + **Mouse Wheel** or trackpad pinch: *Dynamic zoom adjustment*.
+- {*Z*}: Zoom in toward the cursor.
+- {*X*}: Zoom out.
+- {*⌘+*} / {*⌘−*} (Mac) or {*⌃+*} / {*⌃−*} (Windows): Quick zoom.
+- {*⌘2*}: Zoom to the selected area.
+- {*⌘3*}: Fit artwork to screen.
+- {*⌥*} + **Mouse Wheel** or trackpad pinch: *Dynamic zoom adjustment*.
 
 **Moving**
 
-* {*␣*} + **Drag**: Pan across the canvas.
-* {*⌘␣*}: Dynamic zoom or frame zoom on specific areas.
+- {*␣*} + **Drag**: Pan across the canvas.
+- {*⌘␣*}: Dynamic zoom or frame zoom on specific areas.
 
 ## Toolbar
 
@@ -97,14 +97,14 @@ View contextual information about tools and features.
 
 Access all features through logically grouped menus:
 
-* **File**: Create, open, save, import, export
-* **Edit**: Standard editing commands and preferences
-* **View**: Workspace and viewing options
-* **Layer**: Manage layers, groups, masks
-* **Fill**: Create and modify vector fills
-* **Tools**: Drawing and editing tools
-* **Window**: Panel visibility and arrangement
-* **Help**: Documentation, tutorials, Intro Tour
+- **File**: Create, open, save, import, export
+- **Edit**: Standard editing commands and preferences
+- **View**: Workspace and viewing options
+- **Layer**: Manage layers, groups, masks
+- **Fill**: Create and modify vector fills
+- **Tools**: Drawing and editing tools
+- **Window**: Panel visibility and arrangement
+- **Help**: Documentation, tutorials, Intro Tour
 
 ## Interactive Tour
 

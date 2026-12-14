@@ -1,9 +1,13 @@
+# Mask Properties
+
 Masks control the visibility of Fills within a Layer. Vexy Lines provides several options in the **Properties Panel** to refine how your masks look and behave.
 
 To access these settings, select the Layer containing the mask in the **Layers Panel**, then locate and expand the **Mask** section in the **Properties Panel**.
 
 ![image](../media/image-H08yF9.png){width="300"}
+
 #### Invert
+
 ![invert-mode](../media/invert-mode.svg) This option instantly reverses the mask, swapping the visible and hidden areas. It’s useful for quickly creating negative-space effects or inverting complex mask shapes without needing to redraw them.
 
 #### Mask Mode
@@ -16,7 +20,6 @@ This results in clean and clearly defined edges.
 
 ![mask-mode-smooth](../media/mask-mode-smooth-ePtAn2.svg) **Smooth Mask Mode** enables soft, blended transitions along the mask edges.
 Unlike sharp vector clipping, this mode creates gradual fading for smoother and more organic results.
-
 
 #### Opacity
 

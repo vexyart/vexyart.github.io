@@ -1,0 +1,2013 @@
+{
+	"source_archive": "vexy-lines-20260528-1720-restored.flumproj.zip",
+	"original_archive_sha256": "f4358968de4b6d6b75eea5511097d3bea1067fa9eeb8157fa26710baf026ad95",
+	"assets": [
+		{
+			"path": "media/external/cdn.document360.io/view-selection(6)-01.svg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974158/vb/vexy-lines/external/cdn.document360.io/view-selection-6--01.svg",
+			"article": "articles/working-with-documents-1/document-view-options.md",
+			"normalized_article_sha256": "35a2ae2a914a95f88fe558296556494723f9717eb633ae2ac9ecfd854c785e54",
+			"sha256": "4814e577a2b72ee0ed9b9693b79774cd1488aedfdbe8bac1d6f19efe94429046",
+			"bytes": 6194,
+			"content_type": "image/svg+xml"
+		},
+		{
+			"path": "media/external/cdn.document360.io/view-controls(4)-01.svg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974158/vb/vexy-lines/external/cdn.document360.io/view-controls-4--01.svg",
+			"article": "articles/working-with-documents-1/document-view-options.md",
+			"normalized_article_sha256": "35a2ae2a914a95f88fe558296556494723f9717eb633ae2ac9ecfd854c785e54",
+			"sha256": "53ea34a3e3ca5ef1a336cf88511bfe2af2022f0ace94c309acd230121675b58e",
+			"bytes": 6547,
+			"content_type": "image/svg+xml"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(8).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974164/vb/vexy-lines/external/cdn.document360.io/image-8.png",
+			"article": "articles/fills-3/linear-fill.md",
+			"normalized_article_sha256": "37cabe48b25e294d766df154d2af78d44a4fe3e4e632f5cd48ee844f0d9b9941",
+			"sha256": "068243d04d79605073c3f2abe86f7ebd693ed6b224f3a5ba56e53f1182f9ccc5",
+			"bytes": 427181,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(9).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974164/vb/vexy-lines/external/cdn.document360.io/image-9.png",
+			"article": "articles/fills-3/linear-fill.md",
+			"normalized_article_sha256": "37cabe48b25e294d766df154d2af78d44a4fe3e4e632f5cd48ee844f0d9b9941",
+			"sha256": "33a60b109913b050bef20b25df499dc95e61e4c5071ccf4c96421e4ec2aee1e9",
+			"bytes": 261340,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image10ab.png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974164/vb/vexy-lines/external/cdn.document360.io/image10ab.png",
+			"article": "articles/fills-3/linear-fill.md",
+			"normalized_article_sha256": "37cabe48b25e294d766df154d2af78d44a4fe3e4e632f5cd48ee844f0d9b9941",
+			"sha256": "39b6ebf2db74d5a44f9ec1f7f149a4b7ddb1b5b221e56889105b91c2798bd8eb",
+			"bytes": 369898,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(14).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974159/vb/vexy-lines/external/cdn.document360.io/image-14.jpg",
+			"article": "articles/fills-3/linear-fill.md",
+			"normalized_article_sha256": "37cabe48b25e294d766df154d2af78d44a4fe3e4e632f5cd48ee844f0d9b9941",
+			"sha256": "7422cc1bea2e22a469792be53b0ea4bff45f5dd979cd43077676d526dad8813a",
+			"bytes": 295103,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(15).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974159/vb/vexy-lines/external/cdn.document360.io/image-15.jpg",
+			"article": "articles/fills-3/linear-fill.md",
+			"normalized_article_sha256": "37cabe48b25e294d766df154d2af78d44a4fe3e4e632f5cd48ee844f0d9b9941",
+			"sha256": "211ddb194e29a4a07bc1985078ca797ad88f25ebaac5bfdb47c6d5ced45676c7",
+			"bytes": 253047,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(5).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974160/vb/vexy-lines/external/cdn.document360.io/image-5.jpg",
+			"article": "articles/fills-3/linear-fill.md",
+			"normalized_article_sha256": "37cabe48b25e294d766df154d2af78d44a4fe3e4e632f5cd48ee844f0d9b9941",
+			"sha256": "e6a6da7d00b0fa03a3cc6a13d8799047f9a49f4e5645fde2909fd183e8489428",
+			"bytes": 632629,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(745).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974163/vb/vexy-lines/external/cdn.document360.io/image-745.png",
+			"article": "articles/properties-2/color-5.md",
+			"normalized_article_sha256": "ec2ba1a3dc3ce06e22d383c3e532ef2888666aeb6cb7b9d6e47bbc21dad1912a",
+			"sha256": "e607dd3faac2650047d80a81da71e65233c900009faaa578e6ea74f7a0577c88",
+			"bytes": 880774,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(752).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974162/vb/vexy-lines/external/cdn.document360.io/image-752.png",
+			"article": "articles/properties-2/color-5.md",
+			"normalized_article_sha256": "ec2ba1a3dc3ce06e22d383c3e532ef2888666aeb6cb7b9d6e47bbc21dad1912a",
+			"sha256": "3166b435edf1d1b7fce97db8bc369c9d13667649ea4de1d0f6a2e9aab36d947f",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(753).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974163/vb/vexy-lines/external/cdn.document360.io/image-753.png",
+			"article": "articles/properties-2/color-5.md",
+			"normalized_article_sha256": "ec2ba1a3dc3ce06e22d383c3e532ef2888666aeb6cb7b9d6e47bbc21dad1912a",
+			"sha256": "882047e71d90d6fd3de3762a00b03d34ebfc8d7783d8f9abc9b472030e7808e6",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(755).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974166/vb/vexy-lines/external/cdn.document360.io/image-755.png",
+			"article": "articles/properties-2/color-5.md",
+			"normalized_article_sha256": "ec2ba1a3dc3ce06e22d383c3e532ef2888666aeb6cb7b9d6e47bbc21dad1912a",
+			"sha256": "43e3edaec161ee71350dacba66a22f09f4ff464c69f910771d91e20aa1498623",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(756).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974166/vb/vexy-lines/external/cdn.document360.io/image-756.png",
+			"article": "articles/properties-2/color-5.md",
+			"normalized_article_sha256": "ec2ba1a3dc3ce06e22d383c3e532ef2888666aeb6cb7b9d6e47bbc21dad1912a",
+			"sha256": "fc935bf093b8018759838f079717511d9104238a460b7e447d81b57ec45b27ed",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(359).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974168/vb/vexy-lines/external/cdn.document360.io/image-359.png",
+			"article": "articles/tools-4/editor-tool.md",
+			"normalized_article_sha256": "4b57fac3ffff9938274f0aafef456b890c2bee5047f36d792f800da732547a72",
+			"sha256": "fa5f8c1885ecbb768434845b5f2d7f3044362ee9d3ca17362fd8635833174f03",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(357).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974167/vb/vexy-lines/external/cdn.document360.io/image-357.png",
+			"article": "articles/tools-4/editor-tool.md",
+			"normalized_article_sha256": "4b57fac3ffff9938274f0aafef456b890c2bee5047f36d792f800da732547a72",
+			"sha256": "34a0ddc5e7db33d35478d75e15f987c41a8749be2b14c275b3a0e7d7d1695231",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(365).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974167/vb/vexy-lines/external/cdn.document360.io/image-365.png",
+			"article": "articles/tools-4/editor-tool.md",
+			"normalized_article_sha256": "4b57fac3ffff9938274f0aafef456b890c2bee5047f36d792f800da732547a72",
+			"sha256": "9a9ca5b232e4aa16312e041b8520b18adca2a86965f80bffafd6965d280a2e6d",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(368).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974167/vb/vexy-lines/external/cdn.document360.io/image-368.png",
+			"article": "articles/tools-4/editor-tool.md",
+			"normalized_article_sha256": "4b57fac3ffff9938274f0aafef456b890c2bee5047f36d792f800da732547a72",
+			"sha256": "3550bd90b406ad3975896bfe3e4b3bacfc77a04213926f04ed8349cf70142c81",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(370).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974167/vb/vexy-lines/external/cdn.document360.io/image-370.png",
+			"article": "articles/tools-4/editor-tool.md",
+			"normalized_article_sha256": "4b57fac3ffff9938274f0aafef456b890c2bee5047f36d792f800da732547a72",
+			"sha256": "a0cc5fe4bc8b9bd14b46f2386b5a0d964641da374b473fc131342488948c49ee",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(376).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974168/vb/vexy-lines/external/cdn.document360.io/image-376.jpg",
+			"article": "articles/tools-4/editor-tool.md",
+			"normalized_article_sha256": "4b57fac3ffff9938274f0aafef456b890c2bee5047f36d792f800da732547a72",
+			"sha256": "18b6beb6a15db11ca3caf64961ba7b327a85865236c263752ed27bdbafea5845",
+			"bytes": 228039,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(373).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974198/vb/vexy-lines/external/cdn.document360.io/image-373.png",
+			"article": "articles/tools-4/editor-tool.md",
+			"normalized_article_sha256": "4b57fac3ffff9938274f0aafef456b890c2bee5047f36d792f800da732547a72",
+			"sha256": "49b2bd58f17722895c5b922859279b136a23975cdadc5c1ebff6e01cf9ca73e3",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(372).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974172/vb/vexy-lines/external/cdn.document360.io/image-372.png",
+			"article": "articles/tools-4/editor-tool.md",
+			"normalized_article_sha256": "4b57fac3ffff9938274f0aafef456b890c2bee5047f36d792f800da732547a72",
+			"sha256": "137ced4e76b884ff3126f0bd8200756516c644b17a4ec4057f6e20deb0a50662",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(81).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974202/vb/vexy-lines/external/cdn.document360.io/image-81.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "23893c33443780afd670a71310c9b70cc13cb1609b02e94f6ffdda37d5e72e7a",
+			"bytes": 689502,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(82).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974202/vb/vexy-lines/external/cdn.document360.io/image-82.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "688d2878e753007f194e7aed0986f0d3565c6f25d2e3c60fa31f5febcf8657b0",
+			"bytes": 401364,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(89).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974202/vb/vexy-lines/external/cdn.document360.io/image-89.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "8732d93640e373e1964daa81cb5748b777ab218d6e3dc9d88479973bed2d4697",
+			"bytes": 464366,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(90).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974202/vb/vexy-lines/external/cdn.document360.io/image-90.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "1ddc8e9d27feaf377a47d2bc2c0543d46040075feedddfda168f35816a7700f5",
+			"bytes": 853501,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(92)-01.jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974203/vb/vexy-lines/external/cdn.document360.io/image-92--01.jpg",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "a358d001240deee9e894b1c7b3dc4dfbe22b3852c976a1cd2bee8b207c8167b9",
+			"bytes": 556426,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(93).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974203/vb/vexy-lines/external/cdn.document360.io/image-93.jpg",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "2b4b7eb2ca4fb7b1aa6e4c77eb276970e9ebef7f9a32d68cfe5d8596241c72e7",
+			"bytes": 535567,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(86).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974203/vb/vexy-lines/external/cdn.document360.io/image-86.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "38ec18885b9d31b63558528aa15027e3f3b1308c43f68811122b96c9009d1fcc",
+			"bytes": 812782,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(87).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974227/vb/vexy-lines/external/cdn.document360.io/image-87.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "9c764c972dc521e7ffd37ed9b7e3a2482c43f2c4dd7178e3602d3b5af4523f3d",
+			"bytes": 679032,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(52).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974209/vb/vexy-lines/external/cdn.document360.io/image-52.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "8e692e8168ff6d515a26513020a46cbce480a51e45c65363a03d1c15643eb97b",
+			"bytes": 174102,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(53).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974212/vb/vexy-lines/external/cdn.document360.io/image-53.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "88e8d2cebfc5c30d00b6b931ce79c74f88cf84be43b10583e4a04df1d2eadaa4",
+			"bytes": 187986,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(40).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974227/vb/vexy-lines/external/cdn.document360.io/image-40.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "14caa4a4da30bb1ae86d6fec5ef52af07f5abe55022d0d168156b144b1549a67",
+			"bytes": 969605,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(41).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974210/vb/vexy-lines/external/cdn.document360.io/image-41.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "691545b726d20d159231dc13eb58bcfa55332b41791ac2111307ba06a67ab650",
+			"bytes": 922365,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(44).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974210/vb/vexy-lines/external/cdn.document360.io/image-44.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "ded5e5e7eb43d13b5cfe1a439481b27cc732c175081d92ff5c634e6f35774f33",
+			"bytes": 500000,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(43).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974211/vb/vexy-lines/external/cdn.document360.io/image-43.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "cc9d989e077f2b80c960560e7ca3771ade49e08e0e2f35426853cf1fcc2a636d",
+			"bytes": 933918,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(65).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974209/vb/vexy-lines/external/cdn.document360.io/image-65.jpg",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "712385e03170027223d797df39193efa8bf362613acc7996dd72cf82841b3543",
+			"bytes": 632177,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(66).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974219/vb/vexy-lines/external/cdn.document360.io/image-66.jpg",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "a00fdd6ea7c97ce6a8041b0f980ed850830adba88573c3fac529824879f935fa",
+			"bytes": 505784,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(50).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974228/vb/vexy-lines/external/cdn.document360.io/image-50.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "00eeecbf56d697e0f59c11b1370dbd366825049f91142994cc26efad0b3303b2",
+			"bytes": 840924,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(52)-01.png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974209/vb/vexy-lines/external/cdn.document360.io/image-52--01.png",
+			"article": "articles/fills-3/wave-fill.md",
+			"normalized_article_sha256": "74c450c1334ab1b6d163899fd29dae0e439675e70fc90561e57f31e2a125eece",
+			"sha256": "bb308f1a74d5a858130a5027de46fb58f777cdea000b645d151200ff7c43a32c",
+			"bytes": 445768,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(688).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974211/vb/vexy-lines/external/cdn.document360.io/image-688.png",
+			"article": "articles/mesh-5/mesh-properties.md",
+			"normalized_article_sha256": "ecada23eeced7322dd3395a2002b11cf35dd2964ad0fc9f5854dbeae7f9ed405",
+			"sha256": "d0d8ab75855717d142cba06738ffeb80b612121577484e8a91b2cdf81f0487ce",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(686).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974231/vb/vexy-lines/external/cdn.document360.io/image-686.png",
+			"article": "articles/mesh-5/mesh-properties.md",
+			"normalized_article_sha256": "ecada23eeced7322dd3395a2002b11cf35dd2964ad0fc9f5854dbeae7f9ed405",
+			"sha256": "772afefac77ba51fcb69b1db3f1d4f0106dbc4664a56eaa73bf6d8cd1431a62c",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(687).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974214/vb/vexy-lines/external/cdn.document360.io/image-687.png",
+			"article": "articles/mesh-5/mesh-properties.md",
+			"normalized_article_sha256": "ecada23eeced7322dd3395a2002b11cf35dd2964ad0fc9f5854dbeae7f9ed405",
+			"sha256": "fcc36d024200d703bfd49d1d3450af880e3f41a4c71473f00dc523bfbab7fd54",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(669).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974214/vb/vexy-lines/external/cdn.document360.io/image-669.png",
+			"article": "articles/mesh-5/mesh-properties.md",
+			"normalized_article_sha256": "ecada23eeced7322dd3395a2002b11cf35dd2964ad0fc9f5854dbeae7f9ed405",
+			"sha256": "895a69531b3cdc7c051f47a7b1a5a77b9aaa70f1bc29e62d0321019814772173",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(675).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974214/vb/vexy-lines/external/cdn.document360.io/image-675.png",
+			"article": "articles/mesh-5/mesh-properties.md",
+			"normalized_article_sha256": "ecada23eeced7322dd3395a2002b11cf35dd2964ad0fc9f5854dbeae7f9ed405",
+			"sha256": "1e1be22ee3dcccd62b3cc1e2c139b4eee92a3e239cc842ec34a2bc7630ce4fd2",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(676).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974235/vb/vexy-lines/external/cdn.document360.io/image-676.png",
+			"article": "articles/mesh-5/mesh-properties.md",
+			"normalized_article_sha256": "ecada23eeced7322dd3395a2002b11cf35dd2964ad0fc9f5854dbeae7f9ed405",
+			"sha256": "30bdfaca54c460acf00a0fe33faf6b16f0235bc3d110b2481ea64629da26fd6b",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(678).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974235/vb/vexy-lines/external/cdn.document360.io/image-678.png",
+			"article": "articles/mesh-5/mesh-properties.md",
+			"normalized_article_sha256": "ecada23eeced7322dd3395a2002b11cf35dd2964ad0fc9f5854dbeae7f9ed405",
+			"sha256": "e7b957205b6545c91025bcf5f48d6f97ed6e19068b4ce97d155fb38f501374b5",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(684).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974234/vb/vexy-lines/external/cdn.document360.io/image-684.png",
+			"article": "articles/mesh-5/mesh-properties.md",
+			"normalized_article_sha256": "ecada23eeced7322dd3395a2002b11cf35dd2964ad0fc9f5854dbeae7f9ed405",
+			"sha256": "69e04c067c15c36dc09264535466025d767ba5c9076c3cfeea4fe952d7ec29cf",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(685).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974231/vb/vexy-lines/external/cdn.document360.io/image-685.png",
+			"article": "articles/mesh-5/mesh-properties.md",
+			"normalized_article_sha256": "ecada23eeced7322dd3395a2002b11cf35dd2964ad0fc9f5854dbeae7f9ed405",
+			"sha256": "ebf33f4f4701c2baded0499d0490d4817138eadc3a64db9980c58b2ed93ba7b5",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(680).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974232/vb/vexy-lines/external/cdn.document360.io/image-680.png",
+			"article": "articles/mesh-5/mesh-properties.md",
+			"normalized_article_sha256": "ecada23eeced7322dd3395a2002b11cf35dd2964ad0fc9f5854dbeae7f9ed405",
+			"sha256": "b453df1ef2fd642de0a4e0e63bf7e9abdc8257c469545d1099450de2d9a91532",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(384).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974234/vb/vexy-lines/external/cdn.document360.io/image-384.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "5ced5289e22b21f9e84924154a7db130c3c1895717b2fc769f1f66022e926cf8",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(388).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974234/vb/vexy-lines/external/cdn.document360.io/image-388.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "8fde9ed6c959dd74e558cfa5452bf0f3c22b8fe2dbcf5fe69ad76db4658b2ca2",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(389).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974234/vb/vexy-lines/external/cdn.document360.io/image-389.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "40356eff0c375847896bb12f0c9cdd7c40510552c5b2a2b8a35991bde85a4647",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(390).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974238/vb/vexy-lines/external/cdn.document360.io/image-390.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "c5a8391fdc54d87a37ec457ad007ebd1877f4e5e889155f21ecfc1e86c6b06fd",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(397).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974239/vb/vexy-lines/external/cdn.document360.io/image-397.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "09dfbe3febc89cf0ed4a4a9750784f592383acc5db295568c64ce9e30ee7ad23",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(396).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974238/vb/vexy-lines/external/cdn.document360.io/image-396.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "d1dcfa70328318028da30149eff50fa97281b0724afaa301452c247a86416b0c",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(395).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974238/vb/vexy-lines/external/cdn.document360.io/image-395.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "038691dfbcfd3b0260aad7baa5a5c511af9d523ef15b4b7afcad38b8c5b9bb38",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(393).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974241/vb/vexy-lines/external/cdn.document360.io/image-393.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "5a92b16fabe0a56a2f333821741ef6c6582bd9e3096a65a5f9fff0a76d8a1f19",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(400).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974242/vb/vexy-lines/external/cdn.document360.io/image-400.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "5eb80255161e68ad7bd23b114fc5eaf01eda577a757617034fcf55edf96b0dcc",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(401).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974240/vb/vexy-lines/external/cdn.document360.io/image-401.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "c3f0a49e179797971bb6f565bef1763f498ff3b073ffbd4a809b7f4ffc9b81e0",
+			"bytes": 48507,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(403).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974241/vb/vexy-lines/external/cdn.document360.io/image-403.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "186bf72657c5be7b815222bfb6d40da0dab817ed61bc8b0a50cfba7a57e6b400",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(404).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974243/vb/vexy-lines/external/cdn.document360.io/image-404.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "5fc045d21f2525d862eba04926d5c9f5d2250c245d983e6048524bc78de6b3ed",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(407).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974241/vb/vexy-lines/external/cdn.document360.io/image-407.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "87f9e48d7fe01d2e874a6eed2a41a907c0edb74273de535578f3f816978e5475",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(408).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974240/vb/vexy-lines/external/cdn.document360.io/image-408.png",
+			"article": "articles/tools-4/pencil-2.md",
+			"normalized_article_sha256": "76e53e4117a2e4da3f2d1566908d35e70300bccc2fe88bf1a30d3832101a37ea",
+			"sha256": "fb3ff0b49b3e79f556a21e6dffd07c665a1eeb3e8abe7007ed24070e909cb301",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(560).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974243/vb/vexy-lines/external/cdn.document360.io/image-560.png",
+			"article": "articles/properties-2/image-threshold-2.md",
+			"normalized_article_sha256": "c7de01623ac9bd6266f4c23ad879c0ccef2d86e5ddf29cd13c81261ed3b555fb",
+			"sha256": "7c89b8551737d94bcfc39b2e6677e9ed45d047e3e88de14019dfbc6d1674b446",
+			"bytes": 15512,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(573).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974243/vb/vexy-lines/external/cdn.document360.io/image-573.png",
+			"article": "articles/properties-2/image-threshold-2.md",
+			"normalized_article_sha256": "c7de01623ac9bd6266f4c23ad879c0ccef2d86e5ddf29cd13c81261ed3b555fb",
+			"sha256": "fa98ceb54ad3310f6162164badfe31748db48d476dd3a373190e0d2964dbf8e4",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(574).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974244/vb/vexy-lines/external/cdn.document360.io/image-574.png",
+			"article": "articles/properties-2/image-threshold-2.md",
+			"normalized_article_sha256": "c7de01623ac9bd6266f4c23ad879c0ccef2d86e5ddf29cd13c81261ed3b555fb",
+			"sha256": "4c577373406827174faf0423b633e5cf103a538d9760b73663bbcc85fcf67cf7",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(561).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974244/vb/vexy-lines/external/cdn.document360.io/image-561.png",
+			"article": "articles/properties-2/image-threshold-2.md",
+			"normalized_article_sha256": "c7de01623ac9bd6266f4c23ad879c0ccef2d86e5ddf29cd13c81261ed3b555fb",
+			"sha256": "9313485394f81ec4255bdc69fc08d65608892fc9d010f07dcb15814a983db05d",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(562).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974248/vb/vexy-lines/external/cdn.document360.io/image-562.png",
+			"article": "articles/properties-2/image-threshold-2.md",
+			"normalized_article_sha256": "c7de01623ac9bd6266f4c23ad879c0ccef2d86e5ddf29cd13c81261ed3b555fb",
+			"sha256": "348315bd8d3190ca8690069cce0fec97aeb45abf4f19950e8409fadc60106bd5",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(563).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974248/vb/vexy-lines/external/cdn.document360.io/image-563.png",
+			"article": "articles/properties-2/image-threshold-2.md",
+			"normalized_article_sha256": "c7de01623ac9bd6266f4c23ad879c0ccef2d86e5ddf29cd13c81261ed3b555fb",
+			"sha256": "90bc2ed455bd287e18189ac47d433b0932d2889cb94d64e19bd89543441ab17e",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(564).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974248/vb/vexy-lines/external/cdn.document360.io/image-564.png",
+			"article": "articles/properties-2/image-threshold-2.md",
+			"normalized_article_sha256": "c7de01623ac9bd6266f4c23ad879c0ccef2d86e5ddf29cd13c81261ed3b555fb",
+			"sha256": "cd7a70aacee511094ba871ec44058d19c822aff94454a6edee0592ea705d00a0",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(565).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974248/vb/vexy-lines/external/cdn.document360.io/image-565.png",
+			"article": "articles/properties-2/image-threshold-2.md",
+			"normalized_article_sha256": "c7de01623ac9bd6266f4c23ad879c0ccef2d86e5ddf29cd13c81261ed3b555fb",
+			"sha256": "221d34cd8a7251fc97430a24bfb831379fb8c1b5451e6f0003bbdb22d886046a",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(566).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974249/vb/vexy-lines/external/cdn.document360.io/image-566.png",
+			"article": "articles/properties-2/image-threshold-2.md",
+			"normalized_article_sha256": "c7de01623ac9bd6266f4c23ad879c0ccef2d86e5ddf29cd13c81261ed3b555fb",
+			"sha256": "7bca33810b4607c9a1758a699fd7ea9c083aeb16752ab90b1a1a8963d72d5641",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(99).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974249/vb/vexy-lines/external/cdn.document360.io/image-99.png",
+			"article": "articles/fills-3/radial-fill.md",
+			"normalized_article_sha256": "62afc4b2565d3055e314747279c0270277960ea7ecf9d0d7e32ef8f9260a4190",
+			"sha256": "f1857aff5c89ad21f6a5990fb01baf2cbbbef19ddef12bdd9942b9d32446fc67",
+			"bytes": 427725,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(94).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974249/vb/vexy-lines/external/cdn.document360.io/image-94.jpg",
+			"article": "articles/fills-3/radial-fill.md",
+			"normalized_article_sha256": "62afc4b2565d3055e314747279c0270277960ea7ecf9d0d7e32ef8f9260a4190",
+			"sha256": "1ec1b15d4b12cc17853e03042228de367edb622fc260a1c2da22f823d62cda6b",
+			"bytes": 380547,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(96).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974249/vb/vexy-lines/external/cdn.document360.io/image-96.jpg",
+			"article": "articles/fills-3/radial-fill.md",
+			"normalized_article_sha256": "62afc4b2565d3055e314747279c0270277960ea7ecf9d0d7e32ef8f9260a4190",
+			"sha256": "22da0e1f2ddf71899593db1377ac292c0ecb2f6af019c1f462b67c8762b72292",
+			"bytes": 305868,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(98).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974251/vb/vexy-lines/external/cdn.document360.io/image-98.jpg",
+			"article": "articles/fills-3/radial-fill.md",
+			"normalized_article_sha256": "62afc4b2565d3055e314747279c0270277960ea7ecf9d0d7e32ef8f9260a4190",
+			"sha256": "e8bfe77f626de1952a8b6e10ace6d60f3fadf6541855224a298036cfd6034bd8",
+			"bytes": 794880,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(92).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974251/vb/vexy-lines/external/cdn.document360.io/image-92.jpg",
+			"article": "articles/fills-3/radial-fill.md",
+			"normalized_article_sha256": "62afc4b2565d3055e314747279c0270277960ea7ecf9d0d7e32ef8f9260a4190",
+			"sha256": "b3c169dcc403db5a3ec616b6102b0a839b1ea4af35b0917ef44ad7b032cc6cf5",
+			"bytes": 754784,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(63).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974252/vb/vexy-lines/external/cdn.document360.io/image-63.png",
+			"article": "articles/fills-3/radial-fill.md",
+			"normalized_article_sha256": "62afc4b2565d3055e314747279c0270277960ea7ecf9d0d7e32ef8f9260a4190",
+			"sha256": "2565a8688ea3c997075c9021ce54c8172523c52f748a96d454839437094a9461",
+			"bytes": 688396,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(425).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974254/vb/vexy-lines/external/cdn.document360.io/image-425.png",
+			"article": "articles/tools-4/knife-2.md",
+			"normalized_article_sha256": "7b62b7814c1b92138b9aa49b0a8c6b0a353e13602442b7bdf65e62cf42820f5a",
+			"sha256": "8819afe0ba65467eedabada19b449c11037e73d66e32ca5e00b1a82e40261626",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(429).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974254/vb/vexy-lines/external/cdn.document360.io/image-429.png",
+			"article": "articles/tools-4/knife-2.md",
+			"normalized_article_sha256": "7b62b7814c1b92138b9aa49b0a8c6b0a353e13602442b7bdf65e62cf42820f5a",
+			"sha256": "de7cb8f638a1b5f0415aff85c501f44cb1f77d9c63982d843d903811701c588b",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(427).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974254/vb/vexy-lines/external/cdn.document360.io/image-427.png",
+			"article": "articles/tools-4/knife-2.md",
+			"normalized_article_sha256": "7b62b7814c1b92138b9aa49b0a8c6b0a353e13602442b7bdf65e62cf42820f5a",
+			"sha256": "c3e72163fa294ff5b0293bdfbfec91dac99d364af895f3890c99b3cd5ba4618a",
+			"bytes": 111952,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(422).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974254/vb/vexy-lines/external/cdn.document360.io/image-422.png",
+			"article": "articles/tools-4/knife-2.md",
+			"normalized_article_sha256": "7b62b7814c1b92138b9aa49b0a8c6b0a353e13602442b7bdf65e62cf42820f5a",
+			"sha256": "de5ea5923df5d3c2d64196de231f78f42f0dda57c20903111beea59e954aa1be",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(647).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974258/vb/vexy-lines/external/cdn.document360.io/image-647.png",
+			"article": "articles/mask-category/mask-properties-1.md",
+			"normalized_article_sha256": "cfe568a31b492c2b1d110913dbfeada725b843412d4969124481182c63a29a8b",
+			"sha256": "ed3d5a48591b24525df665ff02ea849939751bafa43d7b76a7dee282eab63da8",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(648).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974258/vb/vexy-lines/external/cdn.document360.io/image-648.png",
+			"article": "articles/mask-category/mask-properties-1.md",
+			"normalized_article_sha256": "cfe568a31b492c2b1d110913dbfeada725b843412d4969124481182c63a29a8b",
+			"sha256": "7abe54673d379e3a583dba841c38c87be9f62b5176710a477e1144c17abdc705",
+			"bytes": 65987,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(651).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974258/vb/vexy-lines/external/cdn.document360.io/image-651.png",
+			"article": "articles/mask-category/mask-properties-1.md",
+			"normalized_article_sha256": "cfe568a31b492c2b1d110913dbfeada725b843412d4969124481182c63a29a8b",
+			"sha256": "d9d3447e7eff8939743998ed85f4e32e56f4e3ca46052e6e4582b9211e17aaa2",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(652).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974258/vb/vexy-lines/external/cdn.document360.io/image-652.png",
+			"article": "articles/mask-category/mask-properties-1.md",
+			"normalized_article_sha256": "cfe568a31b492c2b1d110913dbfeada725b843412d4969124481182c63a29a8b",
+			"sha256": "e483e6f855b1debb7511e75df0665fc38bdcffd7dc7195d8d96f08f1744f92a9",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(586).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974260/vb/vexy-lines/external/cdn.document360.io/image-586.png",
+			"article": "articles/properties-2/stroke-thickness-2.md",
+			"normalized_article_sha256": "572b2d9d68e17f3781c7c298dbf58c3fccef0133246b72f47149d60406406b3a",
+			"sha256": "43bac6d1cebcbc6a54c2a3587188760e95979329bdc57140f12f62630f0e049f",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(585).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974259/vb/vexy-lines/external/cdn.document360.io/image-585.png",
+			"article": "articles/properties-2/stroke-thickness-2.md",
+			"normalized_article_sha256": "572b2d9d68e17f3781c7c298dbf58c3fccef0133246b72f47149d60406406b3a",
+			"sha256": "53248736d036eb13ae744f4dca4a1232a1024f34b42e638c91a764a20d751105",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(593).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974259/vb/vexy-lines/external/cdn.document360.io/image-593.png",
+			"article": "articles/properties-2/stroke-thickness-2.md",
+			"normalized_article_sha256": "572b2d9d68e17f3781c7c298dbf58c3fccef0133246b72f47149d60406406b3a",
+			"sha256": "4d4cc8e3195f578d51a32941b912294b150c7c80b008e1fd0454a20ca4201e77",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(594).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974259/vb/vexy-lines/external/cdn.document360.io/image-594.png",
+			"article": "articles/properties-2/stroke-thickness-2.md",
+			"normalized_article_sha256": "572b2d9d68e17f3781c7c298dbf58c3fccef0133246b72f47149d60406406b3a",
+			"sha256": "c00e62b1433557d98749f68aa6d165717108fa7cd1c0867670b66a061f293ca5",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(582).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974259/vb/vexy-lines/external/cdn.document360.io/image-582.png",
+			"article": "articles/properties-2/stroke-thickness-2.md",
+			"normalized_article_sha256": "572b2d9d68e17f3781c7c298dbf58c3fccef0133246b72f47149d60406406b3a",
+			"sha256": "7fb23c7ad6b6c8bc7bee4a396f5dc4ec711c7be04cc25b054a1bf047fffe045f",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(583).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974260/vb/vexy-lines/external/cdn.document360.io/image-583.png",
+			"article": "articles/properties-2/stroke-thickness-2.md",
+			"normalized_article_sha256": "572b2d9d68e17f3781c7c298dbf58c3fccef0133246b72f47149d60406406b3a",
+			"sha256": "2186c1cc7edfc58d1ef8b620778d736e53e4d1713a78dcb54a37d4ae59b636f4",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(598).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974260/vb/vexy-lines/external/cdn.document360.io/image-598.png",
+			"article": "articles/properties-2/stroke-thickness-2.md",
+			"normalized_article_sha256": "572b2d9d68e17f3781c7c298dbf58c3fccef0133246b72f47149d60406406b3a",
+			"sha256": "fdc76fe28c2cfb38e1cc5133ab89f2e5b8282f21a15f53defb59d0cf0812e285",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(599).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974260/vb/vexy-lines/external/cdn.document360.io/image-599.png",
+			"article": "articles/properties-2/stroke-thickness-2.md",
+			"normalized_article_sha256": "572b2d9d68e17f3781c7c298dbf58c3fccef0133246b72f47149d60406406b3a",
+			"sha256": "0ec9b666d8855f2b99d647cd22e63e0501d8411b6f687fb831999d6898cda4ce",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(602).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974260/vb/vexy-lines/external/cdn.document360.io/image-602.png",
+			"article": "articles/properties-2/stroke-thickness-2.md",
+			"normalized_article_sha256": "572b2d9d68e17f3781c7c298dbf58c3fccef0133246b72f47149d60406406b3a",
+			"sha256": "937a26d08397216031bdf05517fde636bda86d0646be889d6a520b87132a9d55",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(613).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974265/vb/vexy-lines/external/cdn.document360.io/image-613.png",
+			"article": "articles/properties-2/dashed-line-1.md",
+			"normalized_article_sha256": "e4a9f02d3a70f576fbb54653c53d09fc7f08d91470e1d7aeaf4f9574f284782c",
+			"sha256": "35cac69273d22c5b8f38b9867d473449dd4f3bb75162d003a14eb8c4bf625a24",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(611).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974265/vb/vexy-lines/external/cdn.document360.io/image-611.png",
+			"article": "articles/properties-2/dashed-line-1.md",
+			"normalized_article_sha256": "e4a9f02d3a70f576fbb54653c53d09fc7f08d91470e1d7aeaf4f9574f284782c",
+			"sha256": "0d91aacd4d9b5e06aa1d968343d80cf5a94d8d66e3b2f4aa1c97883a754652e0",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(616).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974265/vb/vexy-lines/external/cdn.document360.io/image-616.png",
+			"article": "articles/properties-2/dashed-line-1.md",
+			"normalized_article_sha256": "e4a9f02d3a70f576fbb54653c53d09fc7f08d91470e1d7aeaf4f9574f284782c",
+			"sha256": "3be87eca6fc471d3d8d3af9293c31a82f763ba034cb9a727306cf95dbaf208f4",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(617).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974264/vb/vexy-lines/external/cdn.document360.io/image-617.png",
+			"article": "articles/properties-2/dashed-line-1.md",
+			"normalized_article_sha256": "e4a9f02d3a70f576fbb54653c53d09fc7f08d91470e1d7aeaf4f9574f284782c",
+			"sha256": "7533e937c384eeb5ffce8259e9a2325d68bea12265966052e70720d1288dee1e",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(619).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974264/vb/vexy-lines/external/cdn.document360.io/image-619.png",
+			"article": "articles/properties-2/dashed-line-1.md",
+			"normalized_article_sha256": "e4a9f02d3a70f576fbb54653c53d09fc7f08d91470e1d7aeaf4f9574f284782c",
+			"sha256": "551839835e8b44cf1b51d9cdb3341d25449eca3792f3a89d9fad5a42b79053fa",
+			"bytes": 163161,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(618).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974264/vb/vexy-lines/external/cdn.document360.io/image-618.png",
+			"article": "articles/properties-2/dashed-line-1.md",
+			"normalized_article_sha256": "e4a9f02d3a70f576fbb54653c53d09fc7f08d91470e1d7aeaf4f9574f284782c",
+			"sha256": "3b96ac4ae71f5508b5d1f76c3bbc98d34a288aa4b00bd30b70e7367549496f6e",
+			"bytes": 174311,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(435).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974266/vb/vexy-lines/external/cdn.document360.io/image-435.png",
+			"article": "articles/tools-4/brush-1.md",
+			"normalized_article_sha256": "afa7d202dc9c0a59f5f2ce5150235537424fca77931b4d7967f464d3edf52877",
+			"sha256": "6bc66e31726b74f475787069ea8b20c46140adf5409e5f8071b0e8d619bfbfc1",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(438).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974276/vb/vexy-lines/external/cdn.document360.io/image-438.png",
+			"article": "articles/tools-4/brush-1.md",
+			"normalized_article_sha256": "afa7d202dc9c0a59f5f2ce5150235537424fca77931b4d7967f464d3edf52877",
+			"sha256": "bd7995675c1b797f5b64034b8952505109d1bf53e7d0b06f0574bee17ab064fa",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(440).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974277/vb/vexy-lines/external/cdn.document360.io/image-440.png",
+			"article": "articles/tools-4/brush-1.md",
+			"normalized_article_sha256": "afa7d202dc9c0a59f5f2ce5150235537424fca77931b4d7967f464d3edf52877",
+			"sha256": "a40aeb40c373602dc87e9c59443693f0711986c5d5bda9ec0d1c1cbf92dfd251",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(441).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974276/vb/vexy-lines/external/cdn.document360.io/image-441.png",
+			"article": "articles/tools-4/brush-1.md",
+			"normalized_article_sha256": "afa7d202dc9c0a59f5f2ce5150235537424fca77931b4d7967f464d3edf52877",
+			"sha256": "beeeaa87877c893da18cd3289e265a491fa36ed17858fe71e76acf44d36ea9c4",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(443).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974276/vb/vexy-lines/external/cdn.document360.io/image-443.png",
+			"article": "articles/tools-4/brush-1.md",
+			"normalized_article_sha256": "afa7d202dc9c0a59f5f2ce5150235537424fca77931b4d7967f464d3edf52877",
+			"sha256": "b921892b9a34f127c8cff34011e0d6990dc2e57121b0d7ca0490c058b486e5e9",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(445).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974277/vb/vexy-lines/external/cdn.document360.io/image-445.png",
+			"article": "articles/tools-4/brush-1.md",
+			"normalized_article_sha256": "afa7d202dc9c0a59f5f2ce5150235537424fca77931b4d7967f464d3edf52877",
+			"sha256": "39b527e3a0bd54bc4d09e486184583f690faf7b4e058bb0f728bf46b6b8672d9",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(447).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974278/vb/vexy-lines/external/cdn.document360.io/image-447.png",
+			"article": "articles/tools-4/brush-1.md",
+			"normalized_article_sha256": "afa7d202dc9c0a59f5f2ce5150235537424fca77931b4d7967f464d3edf52877",
+			"sha256": "2e5759069279d94afc94a4f378c104c6cb9279d52b17ada0e63c426412d2f701",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(450).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974278/vb/vexy-lines/external/cdn.document360.io/image-450.png",
+			"article": "articles/tools-4/brush-1.md",
+			"normalized_article_sha256": "afa7d202dc9c0a59f5f2ce5150235537424fca77931b4d7967f464d3edf52877",
+			"sha256": "470f123c40cdc346ba11e65fccfb987f06d9d5e27ab67b1f069ddbacd7d3989e",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(452).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974277/vb/vexy-lines/external/cdn.document360.io/image-452.png",
+			"article": "articles/tools-4/brush-1.md",
+			"normalized_article_sha256": "afa7d202dc9c0a59f5f2ce5150235537424fca77931b4d7967f464d3edf52877",
+			"sha256": "96d9ca4a0de81bdf439feae3408860ccbb5bba10acdf2a83c3a350bb25622dfc",
+			"bytes": 300571,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(455).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974278/vb/vexy-lines/external/cdn.document360.io/image-455.png",
+			"article": "articles/tools-4/brush-1.md",
+			"normalized_article_sha256": "afa7d202dc9c0a59f5f2ce5150235537424fca77931b4d7967f464d3edf52877",
+			"sha256": "84d15b6b7345e3734b51f0831c4133dfa47400ceac4208db92f13f7bea7a75a6",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(72).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974284/vb/vexy-lines/external/cdn.document360.io/image-72.png",
+			"article": "articles/fills-3/circular-fill.md",
+			"normalized_article_sha256": "8571cc9324a912a5bb0096e31619a0562cd1291f08df80f6dd9e36ff9367b564",
+			"sha256": "03ddd5a7d778ce0d6acdf83e8e6a5ad27b6f6b2e8c8d614196e38f5cf3d8a571",
+			"bytes": 891577,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(73).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974284/vb/vexy-lines/external/cdn.document360.io/image-73.png",
+			"article": "articles/fills-3/circular-fill.md",
+			"normalized_article_sha256": "8571cc9324a912a5bb0096e31619a0562cd1291f08df80f6dd9e36ff9367b564",
+			"sha256": "7854db857d1494108467e680b21a297e5ed124b115bab8d619e46c3766b1420a",
+			"bytes": 454100,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/doc360/Images/image(117).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974286/vb/vexy-lines/doc360/Images/image-117.png",
+			"article": "articles/fills-3/spiral-fill.md",
+			"normalized_article_sha256": "5716cdabcce146f234d30d36fe2d75bcadc52931b1bc1e51c544524734d9450a",
+			"sha256": "9fb793d6d94ed9ed01e7a58f6bd6e7ec7252b0863402c19e23bf127ed217d4b3",
+			"bytes": 354690,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(78).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974287/vb/vexy-lines/external/cdn.document360.io/image-78.png",
+			"article": "articles/fills-3/spiral-fill.md",
+			"normalized_article_sha256": "5716cdabcce146f234d30d36fe2d75bcadc52931b1bc1e51c544524734d9450a",
+			"sha256": "bccc90c5fde2c574a4529d20dfcf633bf85bde4839b2e912ebae4735e71c3707",
+			"bytes": 884976,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(79).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974288/vb/vexy-lines/external/cdn.document360.io/image-79.png",
+			"article": "articles/fills-3/spiral-fill.md",
+			"normalized_article_sha256": "5716cdabcce146f234d30d36fe2d75bcadc52931b1bc1e51c544524734d9450a",
+			"sha256": "5142595e51a7e3ad547cee55adbf9578301bfd1375b166853c3cf617ce7fb0c7",
+			"bytes": 840524,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(624).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974291/vb/vexy-lines/external/cdn.document360.io/image-624.png",
+			"article": "articles/properties-2/stroke-caps-1.md",
+			"normalized_article_sha256": "320155c7590d1766c64e60fdca04106a96f8f47151bbf574eb87d7df1ea3b177",
+			"sha256": "83971fab7e76607c909feeb68bf40139f864bbf0fba28a7f65d7560a9989be00",
+			"bytes": 54735,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(625).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974294/vb/vexy-lines/external/cdn.document360.io/image-625.png",
+			"article": "articles/properties-2/stroke-caps-1.md",
+			"normalized_article_sha256": "320155c7590d1766c64e60fdca04106a96f8f47151bbf574eb87d7df1ea3b177",
+			"sha256": "ab2bb72ad4e356e8d314becf214cf19fa6658ba23de13d055c939e36bcd27f78",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(627).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974294/vb/vexy-lines/external/cdn.document360.io/image-627.png",
+			"article": "articles/properties-2/stroke-caps-1.md",
+			"normalized_article_sha256": "320155c7590d1766c64e60fdca04106a96f8f47151bbf574eb87d7df1ea3b177",
+			"sha256": "d5464d8f01023fdd379ae94ec47e090564799c7af160c8e054d792bbf0f24faf",
+			"bytes": 53893,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(628).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974294/vb/vexy-lines/external/cdn.document360.io/image-628.png",
+			"article": "articles/properties-2/stroke-caps-1.md",
+			"normalized_article_sha256": "320155c7590d1766c64e60fdca04106a96f8f47151bbf574eb87d7df1ea3b177",
+			"sha256": "3ad8ae598e235dd7432c0cb91b11417183b79bdd69b247899bde9adb34ef46c4",
+			"bytes": 57808,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(630).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974294/vb/vexy-lines/external/cdn.document360.io/image-630.png",
+			"article": "articles/properties-2/stroke-caps-1.md",
+			"normalized_article_sha256": "320155c7590d1766c64e60fdca04106a96f8f47151bbf574eb87d7df1ea3b177",
+			"sha256": "d2678da744d369443ffb1c1f5bb40d3f0e5ed4ba79e5160c33d3efec40807f8e",
+			"bytes": 45377,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(811).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974294/vb/vexy-lines/external/cdn.document360.io/image-811.png",
+			"article": "articles/properties-2/stroke-caps-1.md",
+			"normalized_article_sha256": "320155c7590d1766c64e60fdca04106a96f8f47151bbf574eb87d7df1ea3b177",
+			"sha256": "1a18044a220e0df1b8df97e1ad1a467472cd4356d8059595beb4eab0608f5d94",
+			"bytes": 22238,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image1635(1).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974296/vb/vexy-lines/external/cdn.document360.io/image1635-1.png",
+			"article": "articles/properties-2/emboss-1.md",
+			"normalized_article_sha256": "11de87f6a1b3d1a1d4a6d3f332c3777a42b9ebe0140c1b189a6f86cf8b8da0dd",
+			"sha256": "332b2b1f39885e81bfe1b3405404beeb374fef13a389f154e3471a1f5ab977bd",
+			"bytes": 11204,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(637).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974297/vb/vexy-lines/external/cdn.document360.io/image-637.png",
+			"article": "articles/properties-2/emboss-1.md",
+			"normalized_article_sha256": "11de87f6a1b3d1a1d4a6d3f332c3777a42b9ebe0140c1b189a6f86cf8b8da0dd",
+			"sha256": "c39d540146accdfd5e2edf304fba023e734e65d9f6efab05bd7a4ed1b5c2d462",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(638).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974297/vb/vexy-lines/external/cdn.document360.io/image-638.png",
+			"article": "articles/properties-2/emboss-1.md",
+			"normalized_article_sha256": "11de87f6a1b3d1a1d4a6d3f332c3777a42b9ebe0140c1b189a6f86cf8b8da0dd",
+			"sha256": "0335c3c70d3a5f2effa39b0157440bd3314e88231648a577cc6c6e6633d28e52",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(643).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974298/vb/vexy-lines/external/cdn.document360.io/image-643.png",
+			"article": "articles/properties-2/emboss-1.md",
+			"normalized_article_sha256": "11de87f6a1b3d1a1d4a6d3f332c3777a42b9ebe0140c1b189a6f86cf8b8da0dd",
+			"sha256": "9446fc29ffec1af268b6c0b11b085e5fc772b47abff1eb544b8d2f7a705148a3",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(644).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974298/vb/vexy-lines/external/cdn.document360.io/image-644.png",
+			"article": "articles/properties-2/emboss-1.md",
+			"normalized_article_sha256": "11de87f6a1b3d1a1d4a6d3f332c3777a42b9ebe0140c1b189a6f86cf8b8da0dd",
+			"sha256": "5b57f39ffe2c3943c83ffc25a1d455c0c3793a114bc71b4df8579fbd81b33f4e",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(478).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974299/vb/vexy-lines/external/cdn.document360.io/image-478.png",
+			"article": "articles/tools-4/rectangle-1.md",
+			"normalized_article_sha256": "d678ecef37ce54d08f4aa1ec8c3083a93ddaae68b3d96ecc8c11fa178341f843",
+			"sha256": "43e6dc39a026fd4ebb7a16cb25e00bf0f45c4682f81b0624f87f649cfa2b0586",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(480).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974299/vb/vexy-lines/external/cdn.document360.io/image-480.png",
+			"article": "articles/tools-4/rectangle-1.md",
+			"normalized_article_sha256": "d678ecef37ce54d08f4aa1ec8c3083a93ddaae68b3d96ecc8c11fa178341f843",
+			"sha256": "6a91a04744f75624c3d282b752697ee514dfe930e7a26b86ff96c3ee7c68f8cb",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(482).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974299/vb/vexy-lines/external/cdn.document360.io/image-482.png",
+			"article": "articles/tools-4/rectangle-1.md",
+			"normalized_article_sha256": "d678ecef37ce54d08f4aa1ec8c3083a93ddaae68b3d96ecc8c11fa178341f843",
+			"sha256": "703229dbf525f33f2decf3e2e22ed0f87b34c5fd26830a678fadd04e7264c74f",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(484).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974299/vb/vexy-lines/external/cdn.document360.io/image-484.png",
+			"article": "articles/tools-4/rectangle-1.md",
+			"normalized_article_sha256": "d678ecef37ce54d08f4aa1ec8c3083a93ddaae68b3d96ecc8c11fa178341f843",
+			"sha256": "56fbc85e26e749e2b2d9461c2e630eaecb4c74f76a50e5ba911778f569a68aa8",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(138).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974301/vb/vexy-lines/external/cdn.document360.io/image-138.jpg",
+			"article": "articles/fills-3/halftone-fills.md",
+			"normalized_article_sha256": "3eb178481aff8d03ccd8565e84ca04fcca8520b38754d05948dd705ca0603f7b",
+			"sha256": "4e5e44c907175b575af08bab88f841b05e04cf4d63e97cf9d6b3a6b240eeb4d4",
+			"bytes": 675249,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(139).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974301/vb/vexy-lines/external/cdn.document360.io/image-139.jpg",
+			"article": "articles/fills-3/halftone-fills.md",
+			"normalized_article_sha256": "3eb178481aff8d03ccd8565e84ca04fcca8520b38754d05948dd705ca0603f7b",
+			"sha256": "f274937b9c2729ac9d951504034edd93f77fe81921d365270d5eb7a0eb9ad236",
+			"bytes": 624927,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(143).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974303/vb/vexy-lines/external/cdn.document360.io/image-143.png",
+			"article": "articles/fills-3/halftone-fills.md",
+			"normalized_article_sha256": "3eb178481aff8d03ccd8565e84ca04fcca8520b38754d05948dd705ca0603f7b",
+			"sha256": "c70256197ff09e035176bd18b54cfeabf5f95d7c11332987c609f8c13b49d574",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(144).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974303/vb/vexy-lines/external/cdn.document360.io/image-144.png",
+			"article": "articles/fills-3/halftone-fills.md",
+			"normalized_article_sha256": "3eb178481aff8d03ccd8565e84ca04fcca8520b38754d05948dd705ca0603f7b",
+			"sha256": "63050ff5aadb9b3183dfdce110e0d30b4034116d77defdd831386fda7230bf02",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(140).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974308/vb/vexy-lines/external/cdn.document360.io/image-140.png",
+			"article": "articles/fills-3/halftone-fills.md",
+			"normalized_article_sha256": "3eb178481aff8d03ccd8565e84ca04fcca8520b38754d05948dd705ca0603f7b",
+			"sha256": "c54e1ff732f7e9c3faeaff00f36ace29352fbdf5c5d3779f627666768cc2c8f5",
+			"bytes": 889983,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(139)-01.png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974308/vb/vexy-lines/external/cdn.document360.io/image-139--01.png",
+			"article": "articles/fills-3/halftone-fills.md",
+			"normalized_article_sha256": "3eb178481aff8d03ccd8565e84ca04fcca8520b38754d05948dd705ca0603f7b",
+			"sha256": "eed6cacceb01eef2f9f62b4c69e20ad726289ef3e501dff1a8e19b99a31a519e",
+			"bytes": 741134,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(155).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974309/vb/vexy-lines/external/cdn.document360.io/image-155.png",
+			"article": "articles/fills-3/halftone-fills.md",
+			"normalized_article_sha256": "3eb178481aff8d03ccd8565e84ca04fcca8520b38754d05948dd705ca0603f7b",
+			"sha256": "ea4522105535545d9be714d2b883a6e55c6716f4b59684f88696262598b69987",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(156).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974309/vb/vexy-lines/external/cdn.document360.io/image-156.png",
+			"article": "articles/fills-3/halftone-fills.md",
+			"normalized_article_sha256": "3eb178481aff8d03ccd8565e84ca04fcca8520b38754d05948dd705ca0603f7b",
+			"sha256": "76f59f748ec4e47fbce4bf894c9a851c0098fbe767fbd8fa9affad5b26fda5b0",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(487).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974314/vb/vexy-lines/external/cdn.document360.io/image-487.png",
+			"article": "articles/tools-4/ellipse-1.md",
+			"normalized_article_sha256": "8f1b4e6da671b70c0e04ce1d1be91adc5de9b17b2467367e20ac1a29ddb5a259",
+			"sha256": "3344eb6554c26ca63b46a22cd37507b09533924069882d5eaed18a83ae4500f1",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(488).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974314/vb/vexy-lines/external/cdn.document360.io/image-488.png",
+			"article": "articles/tools-4/ellipse-1.md",
+			"normalized_article_sha256": "8f1b4e6da671b70c0e04ce1d1be91adc5de9b17b2467367e20ac1a29ddb5a259",
+			"sha256": "7f06975eab5684abc2cd09609532767bb3099d05d85a0d130e37d93ef58474b7",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(490).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974314/vb/vexy-lines/external/cdn.document360.io/image-490.png",
+			"article": "articles/tools-4/ellipse-1.md",
+			"normalized_article_sha256": "8f1b4e6da671b70c0e04ce1d1be91adc5de9b17b2467367e20ac1a29ddb5a259",
+			"sha256": "15ae260740ee08cf2ecef6144395d5d3b6d842ba488a969c9bb2f5df37dc6e9f",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(491).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974314/vb/vexy-lines/external/cdn.document360.io/image-491.png",
+			"article": "articles/tools-4/ellipse-1.md",
+			"normalized_article_sha256": "8f1b4e6da671b70c0e04ce1d1be91adc5de9b17b2467367e20ac1a29ddb5a259",
+			"sha256": "c282bc193a3b5313275ce0a01b0316006cc314520531ac3e215d6cf985b2057a",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(159).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974322/vb/vexy-lines/external/cdn.document360.io/image-159.png",
+			"article": "articles/fills-3/trace-fill.md",
+			"normalized_article_sha256": "61b1339505c2bdb92d7aae2f2116194a72779b739d2e1af0d79f2c1fb89cd9d3",
+			"sha256": "8f132dd78d1f943368f63a4c871aa918274b373f785fc29135be98de5594162c",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(149).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974322/vb/vexy-lines/external/cdn.document360.io/image-149.png",
+			"article": "articles/fills-3/trace-fill.md",
+			"normalized_article_sha256": "61b1339505c2bdb92d7aae2f2116194a72779b739d2e1af0d79f2c1fb89cd9d3",
+			"sha256": "8c2efda5c71b795fc07fa12990cae221b84cce2e14a131741ace6da6853a5418",
+			"bytes": 171075,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(161).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974322/vb/vexy-lines/external/cdn.document360.io/image-161.png",
+			"article": "articles/fills-3/trace-fill.md",
+			"normalized_article_sha256": "61b1339505c2bdb92d7aae2f2116194a72779b739d2e1af0d79f2c1fb89cd9d3",
+			"sha256": "35eb683590a0be45948dbc18a8f8d930c515bda8d5e0a349e65eb8a0583770d6",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(164).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974322/vb/vexy-lines/external/cdn.document360.io/image-164.png",
+			"article": "articles/fills-3/trace-fill.md",
+			"normalized_article_sha256": "61b1339505c2bdb92d7aae2f2116194a72779b739d2e1af0d79f2c1fb89cd9d3",
+			"sha256": "8e374bd0129c0de4c4b49f927cda9bce69e9d9c01ecf037a6b1e01582b570077",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(168).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974323/vb/vexy-lines/external/cdn.document360.io/image-168.png",
+			"article": "articles/fills-3/trace-fill.md",
+			"normalized_article_sha256": "61b1339505c2bdb92d7aae2f2116194a72779b739d2e1af0d79f2c1fb89cd9d3",
+			"sha256": "e5b8cd73cd94c76a2277435b34b079b1a962834ca7d1227fd5c769a7ed39cdf0",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(169).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974322/vb/vexy-lines/external/cdn.document360.io/image-169.png",
+			"article": "articles/fills-3/trace-fill.md",
+			"normalized_article_sha256": "61b1339505c2bdb92d7aae2f2116194a72779b739d2e1af0d79f2c1fb89cd9d3",
+			"sha256": "e79c0000a39f3a9cd8fff55783845cc54879405a7f09efd9b1c52088597f0e8b",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(498).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974323/vb/vexy-lines/external/cdn.document360.io/image-498.png",
+			"article": "articles/tools-4/freeform-1.md",
+			"normalized_article_sha256": "bd0b27b30f4ad7aabd0a01800f3ef890cbfe8c9c56401a926f8722579f24bf45",
+			"sha256": "a4de008a88a6fdacea2c7aeee8913d25e3e48a2d5a1c300350843ad138f27588",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(499).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974323/vb/vexy-lines/external/cdn.document360.io/image-499.png",
+			"article": "articles/tools-4/freeform-1.md",
+			"normalized_article_sha256": "bd0b27b30f4ad7aabd0a01800f3ef890cbfe8c9c56401a926f8722579f24bf45",
+			"sha256": "8d14f1ba50fa2350969636b4c28e6e77d68f62f047e9613916f51b2921a3cf1d",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(502).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974324/vb/vexy-lines/external/cdn.document360.io/image-502.png",
+			"article": "articles/tools-4/freeform-1.md",
+			"normalized_article_sha256": "bd0b27b30f4ad7aabd0a01800f3ef890cbfe8c9c56401a926f8722579f24bf45",
+			"sha256": "8a4fea2a167d7fe893a044a11b1a6b4116b5c3c362c8ce3a7cc55893465e24ef",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(503).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974324/vb/vexy-lines/external/cdn.document360.io/image-503.png",
+			"article": "articles/tools-4/freeform-1.md",
+			"normalized_article_sha256": "bd0b27b30f4ad7aabd0a01800f3ef890cbfe8c9c56401a926f8722579f24bf45",
+			"sha256": "b7bd61a12f272334fd2182101279d542bc18c1dcde6b46fab4277ea88f8da921",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(711).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974337/vb/vexy-lines/external/cdn.document360.io/image-711.png",
+			"article": "articles/properties-2/overlap.md",
+			"normalized_article_sha256": "da34b9aef92e70fbba1268cb76f407704aa3ef29877fd395c973916b0658c943",
+			"sha256": "8996aaf3e26659f55ef5878f2398670fae748438162904261519298a2573a06b",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(713).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974337/vb/vexy-lines/external/cdn.document360.io/image-713.png",
+			"article": "articles/properties-2/overlap.md",
+			"normalized_article_sha256": "da34b9aef92e70fbba1268cb76f407704aa3ef29877fd395c973916b0658c943",
+			"sha256": "45b1cc3e100a6d4cadee241b2a12f2836817ebc1a7247133fe6a3180ee73496e",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(706).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974338/vb/vexy-lines/external/cdn.document360.io/image-706.png",
+			"article": "articles/properties-2/overlap.md",
+			"normalized_article_sha256": "da34b9aef92e70fbba1268cb76f407704aa3ef29877fd395c973916b0658c943",
+			"sha256": "b478a56e299ef5899ec70a45c79c727b7e309457e5c889dde4b7ce254165227d",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(707).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974338/vb/vexy-lines/external/cdn.document360.io/image-707.png",
+			"article": "articles/properties-2/overlap.md",
+			"normalized_article_sha256": "da34b9aef92e70fbba1268cb76f407704aa3ef29877fd395c973916b0658c943",
+			"sha256": "c562403105610fe34a27035f8d9e79fa8cac2f31e62071e7d68bc1e61b12d9c2",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(708).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974337/vb/vexy-lines/external/cdn.document360.io/image-708.png",
+			"article": "articles/properties-2/overlap.md",
+			"normalized_article_sha256": "da34b9aef92e70fbba1268cb76f407704aa3ef29877fd395c973916b0658c943",
+			"sha256": "ae10e3cca6996358c51fdde237f98e035400683ccb7793ca3801ee08f4f2bf83",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(185).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974340/vb/vexy-lines/external/cdn.document360.io/image-185.jpg",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "052dbb0de64fc8ebf5de7b9b194d722faef05ad127dc460b103d489f82f1cf0d",
+			"bytes": 810369,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(184).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974340/vb/vexy-lines/external/cdn.document360.io/image-184.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "75d9b9fea82c8df2d99a5b142c3f091537827389f8aa8c459830bf4ceece624a",
+			"bytes": 360508,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(190).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974340/vb/vexy-lines/external/cdn.document360.io/image-190.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "7ffb6733a7c14996b36eb72047b3f36526964e647c2e8b4c8930d7c3d12ffd23",
+			"bytes": 244719,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(189).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974344/vb/vexy-lines/external/cdn.document360.io/image-189.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "6e1271450e955ad95bc98273a4a72fc467f56f7bfbdaf7926096b94b44ebee06",
+			"bytes": 261836,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(196).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974345/vb/vexy-lines/external/cdn.document360.io/image-196.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "58b570adbd211380d0cc6d983b6ffae3e21fa3791deff83f1a0dddb15dade70e",
+			"bytes": 380229,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(197).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974345/vb/vexy-lines/external/cdn.document360.io/image-197.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "4d915b1a10848a0423b92685cf257a996d02d5431ff1dc42ac469bfd9212ff8d",
+			"bytes": 386763,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(199).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974345/vb/vexy-lines/external/cdn.document360.io/image-199.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "740b55fdc7e9c519c83d85e7dfdd645dca90243155a20f9d8a4873b6ed3aa2ee",
+			"bytes": 366877,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(200).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974345/vb/vexy-lines/external/cdn.document360.io/image-200.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "06500a3504396853a453ac03f7ec37720f7cc083bf5abac3e9e8e8b3a8c018d8",
+			"bytes": 357931,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(202).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974346/vb/vexy-lines/external/cdn.document360.io/image-202.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "cd710df7393579c1405f419e4b5ed39a3f26aeba5fcb6da6f14ff514a98ac270",
+			"bytes": 299322,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(203).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974345/vb/vexy-lines/external/cdn.document360.io/image-203.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "81aeefd57577cad62a92623bb01d2b9211db94ff6f32e20666163b4d96e5ba08",
+			"bytes": 300791,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(204).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974346/vb/vexy-lines/external/cdn.document360.io/image-204.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "0ec6c262461cedb11f436d20885ad7e2e0a7fb54034e6eb5be2d395b36a49021",
+			"bytes": 340172,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(205).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974346/vb/vexy-lines/external/cdn.document360.io/image-205.png",
+			"article": "articles/fills-3/scribble-fill.md",
+			"normalized_article_sha256": "5b42f2a1c23369bf1ba121810ad94eaceeeb84c161f7f0f63ec551acbabfd451",
+			"sha256": "310b643b1e9f303ab96c6c696483826eb81a0211c2cb677ffabb021af4b528e8",
+			"bytes": 336050,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(192).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974348/vb/vexy-lines/external/cdn.document360.io/image-192.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "907d3271d9204107f00e73592a634e5611a0219b2089e4bfeae33ad29b59e69d",
+			"bytes": 784251,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(193).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974348/vb/vexy-lines/external/cdn.document360.io/image-193.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "eddcf9d0a001a874e52d836d8b62fb8ad2dcab9cc7788b5f068e6ebc800f15f8",
+			"bytes": 791786,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(210).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974356/vb/vexy-lines/external/cdn.document360.io/image-210.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "d9eda6dfe2fa4c12ec46bd7a2a508fce77e9b9fd0a0c31a225a0c11b13d9af8c",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(211).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974356/vb/vexy-lines/external/cdn.document360.io/image-211.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "bf37754a87389480185fc35a87e79a9422d78bfc56130d3668de183cfef50894",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(212).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974356/vb/vexy-lines/external/cdn.document360.io/image-212.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "7115bc2003f2c4faba48c7d35f3dfd078f6b490899e5514f31bb9e724af48186",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(215).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974356/vb/vexy-lines/external/cdn.document360.io/image-215.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "b9cf506c1a1190bb9405b29d60a69004d8ca0dad2c55f72b353106e19bee7378",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(220).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974357/vb/vexy-lines/external/cdn.document360.io/image-220.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "2fead4ee025a19e13f9718c3573e652ea9cfca1e9f7d65a040ddf2a3d664234b",
+			"bytes": 72410,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(221).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974357/vb/vexy-lines/external/cdn.document360.io/image-221.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "88a5226a7ac5d9c40ed7d39cd51132019dbe0de0787e6d2e0afb655923f03794",
+			"bytes": 57032,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(223).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974357/vb/vexy-lines/external/cdn.document360.io/image-223.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "6ab7d8e6bdf20ccc542739dc79fbffa681cf9c8786bc7c06a3e7d2b6bf6f7d77",
+			"bytes": 68579,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(224).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974357/vb/vexy-lines/external/cdn.document360.io/image-224.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "0d95464d621a88d3b9a764337dfaf3463e2d615c68d87954294858c5b7575287",
+			"bytes": 69289,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(225).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974356/vb/vexy-lines/external/cdn.document360.io/image-225.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "d1de194a2a5a60155f5d6a0aaa35fe94037c0536823faba6f513dd50686eed66",
+			"bytes": 347235,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(229).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974356/vb/vexy-lines/external/cdn.document360.io/image-229.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "f40242e25315a10061203330b00b37f1b246d832fb958e7393e214fe098534cc",
+			"bytes": 853924,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(230).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974356/vb/vexy-lines/external/cdn.document360.io/image-230.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "34586df62b21168cd510d76c3e1892a92784a143b1a9460e16aaba52f239a14c",
+			"bytes": 307841,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(232).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974356/vb/vexy-lines/external/cdn.document360.io/image-232.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "1bf1ba400820c531ebd404ffb7e8432ab9b3240c0ff0b8c1e49214d1cc88e5c1",
+			"bytes": 799996,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(233).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974357/vb/vexy-lines/external/cdn.document360.io/image-233.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "9e3b9365daa5295a0ab224bbc39273fa7501df05bfd3bde886d7344ba73b720c",
+			"bytes": 345134,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/doc360/Images/image(235).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974367/vb/vexy-lines/doc360/Images/image-235.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "3b085f967bf0543d022d8b1145cd594096262a34a7ff41537d820f1bf6eb5c72",
+			"bytes": 200997,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(234).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974357/vb/vexy-lines/external/cdn.document360.io/image-234.png",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "08353f6c452100981c7bc99f5ef28c431d2cdfe98396c1d0e94312c756311e65",
+			"bytes": 202126,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(237).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974357/vb/vexy-lines/external/cdn.document360.io/image-237.jpg",
+			"article": "articles/fills-3/text-fill.md",
+			"normalized_article_sha256": "ffb0311390fd05a970ec78e4ff23b98e645770416c1e61190d13c18b47216bab",
+			"sha256": "c2955a0fb5be8cc517f17812cff5680db128e83e9684a8b837efa5a8fd3ab7aa",
+			"bytes": 656491,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(725).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974368/vb/vexy-lines/external/cdn.document360.io/image-725.jpg",
+			"article": "articles/properties-2/view-2.md",
+			"normalized_article_sha256": "faf72a0bcaa18faa7621e79423adc9285741e187fdeeeb28d61f9bfaabfdee17",
+			"sha256": "61cabab78c01b4b0eb5bacb08faccfe4695c71c9adb210d24c34fadbcbacf5ea",
+			"bytes": 444586,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(726).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974368/vb/vexy-lines/external/cdn.document360.io/image-726.png",
+			"article": "articles/properties-2/view-2.md",
+			"normalized_article_sha256": "faf72a0bcaa18faa7621e79423adc9285741e187fdeeeb28d61f9bfaabfdee17",
+			"sha256": "704e801fdd851bfacf6ee086c5b638b46328fb4df72ede603c99b62dcfb08393",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(728).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974366/vb/vexy-lines/external/cdn.document360.io/image-728.png",
+			"article": "articles/properties-2/view-2.md",
+			"normalized_article_sha256": "faf72a0bcaa18faa7621e79423adc9285741e187fdeeeb28d61f9bfaabfdee17",
+			"sha256": "985f04e6fb3600ad7acfcae02963486af6cabf51898b6cb4b36f54fb3e741ee2",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(729).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974366/vb/vexy-lines/external/cdn.document360.io/image-729.png",
+			"article": "articles/properties-2/view-2.md",
+			"normalized_article_sha256": "faf72a0bcaa18faa7621e79423adc9285741e187fdeeeb28d61f9bfaabfdee17",
+			"sha256": "dcc90607aa8946d80159008619b6d149031f1c3552d4644769d13be4b5d31e5a",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(731).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974366/vb/vexy-lines/external/cdn.document360.io/image-731.png",
+			"article": "articles/properties-2/view-2.md",
+			"normalized_article_sha256": "faf72a0bcaa18faa7621e79423adc9285741e187fdeeeb28d61f9bfaabfdee17",
+			"sha256": "78316bf3030959f290d2ea282f7bd9f5326a3df7a0635aad2388a16b5980e839",
+			"bytes": 309528,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(730).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974366/vb/vexy-lines/external/cdn.document360.io/image-730.png",
+			"article": "articles/properties-2/view-2.md",
+			"normalized_article_sha256": "faf72a0bcaa18faa7621e79423adc9285741e187fdeeeb28d61f9bfaabfdee17",
+			"sha256": "89f1d09fc26db1615c29352999f83285c78f98b8d8b5c1560294df60174e141c",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(734).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974367/vb/vexy-lines/external/cdn.document360.io/image-734.png",
+			"article": "articles/properties-2/view-2.md",
+			"normalized_article_sha256": "faf72a0bcaa18faa7621e79423adc9285741e187fdeeeb28d61f9bfaabfdee17",
+			"sha256": "e2e9edf0870019e22646ba01b198d4fa488cc13fe9302285f4c33e1e5ad601b2",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(736).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974367/vb/vexy-lines/external/cdn.document360.io/image-736.png",
+			"article": "articles/properties-2/view-2.md",
+			"normalized_article_sha256": "faf72a0bcaa18faa7621e79423adc9285741e187fdeeeb28d61f9bfaabfdee17",
+			"sha256": "194913da053e8a6b1a78987260c14b1eabaf39b87980c598c3a2779f8f46585a",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(209)-01.png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974369/vb/vexy-lines/external/cdn.document360.io/image-209--01.png",
+			"article": "articles/fills-3/fractals-fill.md",
+			"normalized_article_sha256": "9d2e93cd9cff63f1d5831a3e585fd7792f4c86c3e2c3962ddfba82913b794da5",
+			"sha256": "3e3836e741b9566c7fb78574a360719e7c33feb88b45c5853e8ac6836b669e03",
+			"bytes": 31750,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(296).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974383/vb/vexy-lines/external/cdn.document360.io/image-296.png",
+			"article": "articles/fills-3/blend-fill.md",
+			"normalized_article_sha256": "b7ea485dbaea84c497b57f143c3fcf0c98e889b80f138cf3c855481a90cd3ada",
+			"sha256": "16af02b4c7c97652cebeccf754db427ee6da64d61dc99cf8f19543221544e4e4",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(309).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974383/vb/vexy-lines/external/cdn.document360.io/image-309.png",
+			"article": "articles/fills-3/blend-fill.md",
+			"normalized_article_sha256": "b7ea485dbaea84c497b57f143c3fcf0c98e889b80f138cf3c855481a90cd3ada",
+			"sha256": "b9b55ee5ae9934fe48dc5879562c06cc271e1a220b7679f6a57bb4824d16f53d",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(308).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974382/vb/vexy-lines/external/cdn.document360.io/image-308.png",
+			"article": "articles/fills-3/blend-fill.md",
+			"normalized_article_sha256": "b7ea485dbaea84c497b57f143c3fcf0c98e889b80f138cf3c855481a90cd3ada",
+			"sha256": "db45cd398262964c66b6ddfc209c3a2660913290e8d86e3827e721ad474f8dd2",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(277).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974382/vb/vexy-lines/external/cdn.document360.io/image-277.png",
+			"article": "articles/fills-3/blend-fill.md",
+			"normalized_article_sha256": "b7ea485dbaea84c497b57f143c3fcf0c98e889b80f138cf3c855481a90cd3ada",
+			"sha256": "c92a02632204f11b92df4037f6c44e1f3688c49a64a9e8d6d3aac916759ebe04",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(278).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974382/vb/vexy-lines/external/cdn.document360.io/image-278.png",
+			"article": "articles/fills-3/blend-fill.md",
+			"normalized_article_sha256": "b7ea485dbaea84c497b57f143c3fcf0c98e889b80f138cf3c855481a90cd3ada",
+			"sha256": "07ac14d31d756d7178c49a99aa7dcdd0a3576d7fec173ec56d6d8c38bbb197e4",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(316).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974382/vb/vexy-lines/external/cdn.document360.io/image-316.png",
+			"article": "articles/fills-3/blend-fill.md",
+			"normalized_article_sha256": "b7ea485dbaea84c497b57f143c3fcf0c98e889b80f138cf3c855481a90cd3ada",
+			"sha256": "70bda1dd3f0ae708e145a956753524c2ece915dea56fcfc940ce756bbd2ab02b",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(315).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974382/vb/vexy-lines/external/cdn.document360.io/image-315.png",
+			"article": "articles/fills-3/blend-fill.md",
+			"normalized_article_sha256": "b7ea485dbaea84c497b57f143c3fcf0c98e889b80f138cf3c855481a90cd3ada",
+			"sha256": "d02388e78bf841066fbb4ec76dd4867502829e5cb2d48ff770a4c386d7f90a7e",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(318).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974382/vb/vexy-lines/external/cdn.document360.io/image-318.png",
+			"article": "articles/fills-3/blend-fill.md",
+			"normalized_article_sha256": "b7ea485dbaea84c497b57f143c3fcf0c98e889b80f138cf3c855481a90cd3ada",
+			"sha256": "4a88a95c6acbe1753479d70a3e8f9de7fb18287edf49730f0c5826f503bb654c",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(319).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974382/vb/vexy-lines/external/cdn.document360.io/image-319.png",
+			"article": "articles/fills-3/blend-fill.md",
+			"normalized_article_sha256": "b7ea485dbaea84c497b57f143c3fcf0c98e889b80f138cf3c855481a90cd3ada",
+			"sha256": "224a37a893627eae48ed7132f67c3e2a40aae767b16ae983845183c7db8671ee",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(282).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974382/vb/vexy-lines/external/cdn.document360.io/image-282.png",
+			"article": "articles/fills-3/blend-fill.md",
+			"normalized_article_sha256": "b7ea485dbaea84c497b57f143c3fcf0c98e889b80f138cf3c855481a90cd3ada",
+			"sha256": "d0fcb491ebe043e7693d16a5703671bfa969bdafebc85fc5bde63167b3b5bb96",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(321).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974400/vb/vexy-lines/external/cdn.document360.io/image-321.png",
+			"article": "articles/fills-3/balanced-fill.md",
+			"normalized_article_sha256": "a44ea2178a06af29cae3e2ec4840cfcf5504f55aa8806b41385239dd4c789433",
+			"sha256": "76a45c8465919bf7876ed66be4becbbeb3423c6c20ff317b8c62335af196b9a6",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(322).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974400/vb/vexy-lines/external/cdn.document360.io/image-322.png",
+			"article": "articles/fills-3/balanced-fill.md",
+			"normalized_article_sha256": "a44ea2178a06af29cae3e2ec4840cfcf5504f55aa8806b41385239dd4c789433",
+			"sha256": "95d471788cc6ec01717b7142bf3fd9a03e26647eb85943b013c5d5f06305b02c",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(325).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974400/vb/vexy-lines/external/cdn.document360.io/image-325.png",
+			"article": "articles/fills-3/balanced-fill.md",
+			"normalized_article_sha256": "a44ea2178a06af29cae3e2ec4840cfcf5504f55aa8806b41385239dd4c789433",
+			"sha256": "3c1e686dd0f249edd479afc3f40c05c44fbfcd495ae878e12fcd6f3cbd0acd0a",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(326).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974401/vb/vexy-lines/external/cdn.document360.io/image-326.png",
+			"article": "articles/fills-3/balanced-fill.md",
+			"normalized_article_sha256": "a44ea2178a06af29cae3e2ec4840cfcf5504f55aa8806b41385239dd4c789433",
+			"sha256": "92ce76dc24342812c97aef2488c0cad3cf859420e09d4290039d55f5cc2c79dd",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(267).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974401/vb/vexy-lines/external/cdn.document360.io/image-267.png",
+			"article": "articles/fills-3/balanced-fill.md",
+			"normalized_article_sha256": "a44ea2178a06af29cae3e2ec4840cfcf5504f55aa8806b41385239dd4c789433",
+			"sha256": "bba2e9ef20bd2bc84c14c335cf26f4859317f6d9904e23714b536748e7d4ff9f",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(268).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974400/vb/vexy-lines/external/cdn.document360.io/image-268.png",
+			"article": "articles/fills-3/balanced-fill.md",
+			"normalized_article_sha256": "a44ea2178a06af29cae3e2ec4840cfcf5504f55aa8806b41385239dd4c789433",
+			"sha256": "6e42bfaf9348d0ae332ee5d89fb79259c8157ceaa935dafeac92a394c1c101d4",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(289).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974401/vb/vexy-lines/external/cdn.document360.io/image-289.png",
+			"article": "articles/fills-3/balanced-fill.md",
+			"normalized_article_sha256": "a44ea2178a06af29cae3e2ec4840cfcf5504f55aa8806b41385239dd4c789433",
+			"sha256": "1e64aff14dc38f7cc1621a9672ef496a39e13a56d94f30d195445251dadfc709",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(290).png",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974401/vb/vexy-lines/external/cdn.document360.io/image-290.png",
+			"article": "articles/fills-3/balanced-fill.md",
+			"normalized_article_sha256": "a44ea2178a06af29cae3e2ec4840cfcf5504f55aa8806b41385239dd4c789433",
+			"sha256": "ee1cef04f8bb5a8804aab6140401231ca15bca802acc0f7b239d9130a997b9f4",
+			"bytes": 1048588,
+			"content_type": "image/png"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(335).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974405/vb/vexy-lines/external/cdn.document360.io/image-335.jpg",
+			"article": "articles/fills-3/propagated-fills.md",
+			"normalized_article_sha256": "1940bc921458bd885a94dd85d029bae2e0a0869c4c0c37570913be7af2054db4",
+			"sha256": "91899b5af84e2a926545490aa4a7d98f0c252932c17dd3ed36bbd06f20c6b30e",
+			"bytes": 883165,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(334).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974405/vb/vexy-lines/external/cdn.document360.io/image-334.jpg",
+			"article": "articles/fills-3/propagated-fills.md",
+			"normalized_article_sha256": "1940bc921458bd885a94dd85d029bae2e0a0869c4c0c37570913be7af2054db4",
+			"sha256": "017efcf4ef17867e78dcbb61acaae2286b6e64f8727cea1db7f38192d1317fa7",
+			"bytes": 679778,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(339).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974405/vb/vexy-lines/external/cdn.document360.io/image-339.jpg",
+			"article": "articles/fills-3/propagated-fills.md",
+			"normalized_article_sha256": "1940bc921458bd885a94dd85d029bae2e0a0869c4c0c37570913be7af2054db4",
+			"sha256": "8bef7ee83d9cb2652ae99df0893d42df0c8c2de28611c4ce479e9ccddec37256",
+			"bytes": 936397,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(341).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974405/vb/vexy-lines/external/cdn.document360.io/image-341.jpg",
+			"article": "articles/fills-3/propagated-fills.md",
+			"normalized_article_sha256": "1940bc921458bd885a94dd85d029bae2e0a0869c4c0c37570913be7af2054db4",
+			"sha256": "73399c684096f4efbf8b149a682fb563a5a3382a2278b473c2df3808f85e6979",
+			"bytes": 946122,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(349).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974411/vb/vexy-lines/external/cdn.document360.io/image-349.jpg",
+			"article": "articles/fills-3/propagated-fills.md",
+			"normalized_article_sha256": "1940bc921458bd885a94dd85d029bae2e0a0869c4c0c37570913be7af2054db4",
+			"sha256": "dbdbdd7a57c65ade7f4828214e993aae6ebcf1ee2e6c288dd161265896e5989a",
+			"bytes": 1056223,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(350).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974411/vb/vexy-lines/external/cdn.document360.io/image-350.jpg",
+			"article": "articles/fills-3/propagated-fills.md",
+			"normalized_article_sha256": "1940bc921458bd885a94dd85d029bae2e0a0869c4c0c37570913be7af2054db4",
+			"sha256": "4a1e32263e18c30327aefc53755bbd3ad219f393ff96cbd144b4c87ebec474b4",
+			"bytes": 1056557,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(355).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974413/vb/vexy-lines/external/cdn.document360.io/image-355.jpg",
+			"article": "articles/fills-3/mask-fill.md",
+			"normalized_article_sha256": "1ad5be92a709cf95821a0f5869b94b28246806b032ed6802feb5b175d0dcdca3",
+			"sha256": "fed4a24ad1c85f10a371b880cf0adc5fcd29c61e5561ec095454864b2dd48a80",
+			"bytes": 578918,
+			"content_type": "image/jpeg"
+		},
+		{
+			"path": "media/external/cdn.document360.io/image(356).jpg",
+			"url": "https://res.cloudinary.com/fontlab/image/upload/v1779974413/vb/vexy-lines/external/cdn.document360.io/image-356.jpg",
+			"article": "articles/fills-3/mask-fill.md",
+			"normalized_article_sha256": "1ad5be92a709cf95821a0f5869b94b28246806b032ed6802feb5b175d0dcdca3",
+			"sha256": "518f4e1a650fea1f63762839eabb60016fc4bd5a149cc19d5c1f3aa77ce3874a",
+			"bytes": 680145,
+			"content_type": "image/jpeg"
+		}
+	]
+}

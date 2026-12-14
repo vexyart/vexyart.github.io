@@ -6,8 +6,6 @@ After creating, Handmade fills are automatically set to Manual mode. If you are 
 
 ![image](../media/image-pNzfRP.png){width="300"}
 
-|  |  |  |
-| --- | --- | --- |
-|![image.png](../media/doc360/Images/image-FK31Z2QD.png){width="300"}|![image.png](../media/external/cdn.document360.io/image-ZFP91QX6.png){width="300"}|![image.png](../media/external/cdn.document360.io/image-SYDXQ6WN.png){width="300"}|
-
-
+|                                                                      |                                                                                    |                                                                                    |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| ![image.png](../media/doc360/Images/image-FK31Z2QD.png){width="300"} | ![image.png](../media/external/cdn.document360.io/image-ZFP91QX6.png){width="300"} | ![image.png](../media/external/cdn.document360.io/image-SYDXQ6WN.png){width="300"} |

@@ -6,10 +6,10 @@ The main **Toolbar** includes quick-access buttons to toggle the visibility of k
 
 ![Toolbar View Control Buttons](../media/doc360/Images/image-M4368HKU.png){width="177"}
 
-![Highlight Edges icon](../media/external/cdn.document360.io/view-selection(6)-01.svg) **Highlight Selection** 
+![Highlight Edges icon](<../media/external/cdn.document360.io/view-selection(6)-01.svg>) **Highlight Selection**
 When enabled, highlights the edges of current selection.
 
-![Show Masks icon](../media/external/cdn.document360.io/view-controls(4)-01.svg) **Highlight Masks**
+![Show Masks icon](<../media/external/cdn.document360.io/view-controls(4)-01.svg>) **Highlight Masks**
 Highlight the edges of masks and the grid lines of meshes.
 
 ![Show Fills icon](../media/doc360/Images/show-fills.svg) **Show Fills**
@@ -22,10 +22,10 @@ Toggles the visibility of any Source Images associated with the document or acti
 
 The **View** option in the main menu bar provides access to a broader range of display settings, including:
 
-*   Zoom level controls and navigation commands.
-*   Options to show or hide specific user interface panels (like Properties, Layers, etc.).
-*   Settings for the workspace background color.
-*   Manual refresh commands and rendering quality options (if applicable).
+- Zoom level controls and navigation commands.
+- Options to show or hide specific user interface panels (like Properties, Layers, etc.).
+- Settings for the workspace background color.
+- Manual refresh commands and rendering quality options (if applicable).
 
 ## Workspace Settings
 
@@ -50,4 +50,3 @@ The **Properties Panel** contains a dedicated **VIEW** section offering more gra
 ![view-max-cap-len](../media/view-max-cap-len.svg) **Max cap length** controls the maximum sharpening of curve endpoints.
 
 ![view-min-thickness](../media/view-min-thickness.svg) **Line thickness range** defines the minimum and maximum thickness of fill lines.
-

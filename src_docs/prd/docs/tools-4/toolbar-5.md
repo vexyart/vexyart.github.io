@@ -1,6 +1,9 @@
+# Toolbar
+
 The **Toolbar** gives you quick access to essential tools and controls. Located at the top of the workspace, it's designed to streamline your workflow.
 
 ### Tool Buttons
+
 These tools help you create, select, and modify objects in your designs.
 
 ![Tools](../media/doc360/Images/image-BWBHG2O5.png){width="380"}
@@ -26,6 +29,7 @@ These tools help you create, select, and modify objects in your designs.
 You can toggle text labels for tools through **Window -> Toolbar -> Text Labels**.
 
 ### Refresh buttons
+
 These controls determine how and when fills update after making changes to your document.
 
 ![image.png](../media/doc360/Images/image%28512%29.png){width="134"}
@@ -39,17 +43,19 @@ These controls determine how and when fills update after making changes to your 
 > To show this panel in your toolbar, go to **Window → Toolbar → Refresh Buttons**.
 
 ### Undo buttons
+
 These buttons let you step backward or forward through your editing history.
 
 ![image.png](../media/doc360/Images/image%28513%29.png){width="87"}
 
 ![undo](../media/doc360/Images/undo.svg) **Undo** {*⌘Z*}/{*⌃Z*} - Reverses your last action, letting you step back through your editing history.
 
-![redo](../media/doc360/Images/redo.svg) **Redo** {*⌘⇧Z*}/{*⌃{*⇧Z*} - Restores actions that were previously undone, allowing you to move forward in your editing history.
+![redo](../media/doc360/Images/redo.svg) **Redo** {*⌘⇧Z*}/{\*⌃{*⇧Z*} - Restores actions that were previously undone, allowing you to move forward in your editing history.
 
 > To show this panel in your toolbar, go to **Window → Toolbar → Undo Buttons**.
 
 ### Zoom buttons
+
 These controls adjust your view of the artwork, helping you focus on details or see the big picture.
 
 ![image.png](../media/doc360/Images/image%28514%29.png){width="170"}
@@ -67,6 +73,7 @@ $~$
 ![Zoom to Actual Size](../media/doc360/Images/zoom-actual.svg) **Zoom to Actual Size** - Shows your artwork at 100% scale.
 
 ### View mode buttons
+
 These buttons control what elements are visible in your workspace, helping you focus on specific aspects of your design.
 
 ![image.png](../media/doc360/Images/image%28515%29.png){width="182"}
@@ -84,4 +91,3 @@ These buttons control what elements are visible in your workspace, helping you f
 This button appears only in unregistered copies of Vexy Lines. Click it to activate your software and unlock all features.
 
 ![image.png](../media/doc360/Images/image-G6B81LN8.png){width="93"}
-

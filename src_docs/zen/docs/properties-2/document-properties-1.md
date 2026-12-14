@@ -5,8 +5,8 @@ The Document Properties dialog allows you to modify key parameters of your docum
 To open the Document Properties dialog:
 
 1. Click on the **View** panel in the right sidebar
-2. Locate the **Document Size** section at the bottom
-3. Click the **"..."** button next to the dimensions
+1. Locate the **Document Size** section at the bottom
+1. Click the **"..."** button next to the dimensions
 
 Alternatively, you can access it from the **File** menu by selecting **Document Properties**.
 

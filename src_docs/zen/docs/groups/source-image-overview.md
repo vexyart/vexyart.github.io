@@ -9,6 +9,7 @@ When an object is selected, the document's background will display the Source Im
 The first image is added to the document when you create it and is linked to the document's root group. To add an image to the document, simply drag and drop it into the program's workspace. This action will trigger a dialog with available options.
 
 You can:
+
 - Create a new document based on the uploaded image.
 - Add a new group with this image.
 - If a group in the document is selected, you can either replace the image in the selected group or simply add the image to this selected group.

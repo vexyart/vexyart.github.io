@@ -1,3 +1,5 @@
+# Add a First Fill
+
 In Vexy Lines, a **Fill** is the core mechanism that transforms your source image into vector artwork. Fills generate patterns of vector lines or shapes based on the image’s details, with each fill type offering a distinct artistic style.
 
 ## How to Add a Fill
@@ -9,18 +11,18 @@ You can add a new **Fill** to your document in several ways:
 ![Fill > New menu option](../media/menu_fill.png){width="393"}
 
 1. Navigate to **Fill > New** in the main menu bar.
-2. A dropdown list displays the available fill types.
-3. Select the desired fill type.
-4. The new fill is added to the currently selected layer (or a new layer if none is selected) and appears in the **Layers Panel**.
+1. A dropdown list displays the available fill types.
+1. Select the desired fill type.
+1. The new fill is added to the currently selected layer (or a new layer if none is selected) and appears in the **Layers Panel**.
 
 #### Using the Layers Panel
 
 ![Add New Fill button in Layers Panel](../media/doc360/Images/image-5XG87IRT.png){width="218"}
 
 1. Locate the **Layers Panel** (at the left side of the workspace by default).
-2. Click the **Add new fill** button ![add-fill](../media/doc360/Images/add-fill.svg) at the bottom of the panel.
-3. Choose the desired fill type from the pop-up menu.
-4. The fill is added to the selected layer in your document.
+1. Click the **Add new fill** button ![add-fill](../media/doc360/Images/add-fill.svg) at the bottom of the panel.
+1. Choose the desired fill type from the pop-up menu.
+1. The fill is added to the selected layer in your document.
 
 #### In a New Document
 
@@ -29,8 +31,8 @@ You can add a new **Fill** to your document in several ways:
 If your document is currently empty:
 
 1. **Click to add your first fill** will appear in the **Layers Panel**.
-2. Click this prompt to open the fill type selection menu.
-3. Select a fill type to add it to a new layer.
+1. Click this prompt to open the fill type selection menu.
+1. Select a fill type to add it to a new layer.
 
 ## Overview of Fill Types
 
@@ -73,12 +75,15 @@ Vexy Lines offers a range of fill types, each producing a different visual effec
 Once a fill is added, you can adjust its appearance using the **Properties Panel**:
 
 1. Select the fill you want to modify by clicking its name in the **Layers Panel**.
-2. Locate the **Properties Panel** (usually positioned on the right side of the workspace).
+
+1. Locate the **Properties Panel** (usually positioned on the right side of the workspace).
 
    ![Properties Panel showing Fill settings](../media/doc360/Images/image-79ZFZMEK.png){width="285"}
-4. The panel displays settings specific to the selected fill type.
-5. Adjust fill parameters:
-   
+
+1. The panel displays settings specific to the selected fill type.
+
+1. Adjust fill parameters:
+
    **Interval:** Controls the spacing between lines or elements.
 
    **Angle:** Sets the orientation or direction of the fill pattern.
@@ -86,15 +91,16 @@ Once a fill is added, you can adjust its appearance using the **Properties Panel
    **Thickness:** Adjusts the width of the lines or strokes.
 
    *(Other settings specific to the fill type will also be available.)*
-7. Changes are reflected on the Canvas in real time, allowing you to see the effect of your adjustments immediately.
+
+1. Changes are reflected on the Canvas in real time, allowing you to see the effect of your adjustments immediately.
 
 ## Working with Fills
 
-* **Start Focused:** Begin by experimenting with a single fill type to understand its behavior and settings.
-* **Adjust Gradually:** Small modifications to properties like interval, thickness, or angle can significantly alter the result.
-* **Layer Fills:** Combine multiple fills on different layers (or sometimes on the same layer) to create more complex and textured artwork.
-* **Reset Option:** Look for reset buttons (to the right of many individual settings) in the Properties Panel to revert adjustments if needed.
-* **Save Variations:** If you achieve a result you like, consider saving a version of your document (**File > Save As...**) before making further significant changes.
+- **Start Focused:** Begin by experimenting with a single fill type to understand its behavior and settings.
+- **Adjust Gradually:** Small modifications to properties like interval, thickness, or angle can significantly alter the result.
+- **Layer Fills:** Combine multiple fills on different layers (or sometimes on the same layer) to create more complex and textured artwork.
+- **Reset Option:** Look for reset buttons (to the right of many individual settings) in the Properties Panel to revert adjustments if needed.
+- **Save Variations:** If you achieve a result you like, consider saving a version of your document (**File > Save As...**) before making further significant changes.
 
 ## Common Questions
 

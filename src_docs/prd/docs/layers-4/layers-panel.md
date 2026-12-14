@@ -1,3 +1,5 @@
+# Layers Panel
+
 The Layers panel is an essential part of the Vexy Lines interface, designed to help you organize your document structure, quickly select objects, and access their properties. Think of it as your document navigator and control center.
 
 ![image.png](../media/doc360/Images/image-L2OIKCDM.png){width="300"}
@@ -24,8 +26,7 @@ Similarly, {*⌥*}-click the eye icon to show or hide all objects at the current
 
 {*⌘⌥*}/{*⌃⌥*}-click the eye icon to show or hide all objects in the entire document.
 
-
-$~~~$
+$\~~~$
 
 Different object types have their own set of properties, which can be adjusted by clicking the icons in each row.
 
@@ -43,21 +44,22 @@ At the bottom of the panel, you'll find useful buttons for managing your documen
 
 Depending on what you have selected, additional buttons may appear:
 
-* When a Layer is selected:
-![image.png](../media/doc360/Images/image-0BTT5IQJ.png){width="225"} 
+- When a Layer is selected:
+  ![image.png](../media/doc360/Images/image-0BTT5IQJ.png){width="225"}
 
 ![mesh-add.svg](../media/doc360/Images/mesh-add.svg) Toggles Mesh mode for advanced layer transformations.
 
-* When a Fill is selected:
-![image.png](../media/doc360/Images/image-ZC1CQKZ9.png){width="225"}
+- When a Fill is selected:
+  ![image.png](../media/doc360/Images/image-ZC1CQKZ9.png){width="225"}
 
 ![fill-clone.svg](../media/doc360/Images/fill-clone.svg) Creates a clone of the selected fill.
 
-
 ### Objects
+
 Let's explore how different object types are displayed in the Layers panel and which properties are available for each.
 
 #### Fills
+
 Fill objects show an icon representing their type, along with a non-editable label indicating the fill style.
 
 ![Fill Type and Label](../media/doc360/Images/image-NFDDVCUO.png){width="218"}
@@ -92,11 +94,10 @@ When you select a layer, the **Set Mesh** option becomes available. This feature
 
 ![image.png](../media/doc360/Images/image-WFI9OX9K.png){width="218"}
 
-
 > For more detailed information about working with meshes, refer to this article: [Mesh](/v1/docs/mesh-3)
- 
- $~~$
- 
+
+$\~~$
+
 When a fill is within a Layer that has Mesh mode enabled and the **Hidden strokes removal** property is active, you'll see an icon on the right side of the fill's row indicating which side of the Mesh the fill is assigned to. Similar to how a sheet of paper has two sides, fills can be placed on the front side, back side, or both sides of a Mesh.
 
 ![image.png](../media/doc360/Images/image-REXSML9H.png){width="218"}
@@ -109,9 +110,9 @@ You can cycle through these options by clicking on the icon:
 
 ![Fill only on the reverse side](../media/doc360/Images/overlap-3.svg) Fill only on the reverse side.
 
-| both | front | back |
-| --- | --- | --- |
-|![image.png](../media/doc360/Images/image-9R8UHA7Y.png){width="300"}|![image.png](../media/external/cdn.document360.io/image-941DDGY7.png){width="300"}|![image.png](../media/external/cdn.document360.io/image-TRGGDE2S.png){width="300"}|
+| both                                                                 | front                                                                              | back                                                                               |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| ![image.png](../media/doc360/Images/image-9R8UHA7Y.png){width="300"} | ![image.png](../media/external/cdn.document360.io/image-941DDGY7.png){width="300"} | ![image.png](../media/external/cdn.document360.io/image-TRGGDE2S.png){width="300"} |
 
 This powerful feature allows you to create objects with different fill styles on each side of the Mesh.
 
@@ -119,27 +120,24 @@ This powerful feature allows you to create objects with different fill styles on
 
 ![image.png](../media/doc360/Images/image-KYUPLNQ6.png){width="620"}
 
-
-
 In the Layer object row, besides the Preview and Lock buttons, there is a Mask Overlay button. This button activates the "opaque mask" property. In other words, all masks under this mask will either be "Shaded" if the mask is in Smooth mask mode, or the area of this mask will be excluded from other masks.
 
 ![image.png](../media/doc360/Images/image-0PGAIPXV.png){width="227"}
 
-| mask overlay: off | mask overlay: on |
-| --- | --- |
-|![image.png](../media/doc360/Images/image-9YSTURPK.png){width="250"}|![image.png](../media/external/cdn.document360.io/image-7E99K3H4.png){width="250"}|
-|![image.png](../media/doc360/Images/image-VEQF3D9W.png){width="250"}|![image.png](../media/external/cdn.document360.io/image-JB81992L.png){width="250"}|
+| mask overlay: off                                                    | mask overlay: on                                                                   |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| ![image.png](../media/doc360/Images/image-9YSTURPK.png){width="250"} | ![image.png](../media/external/cdn.document360.io/image-7E99K3H4.png){width="250"} |
+| ![image.png](../media/doc360/Images/image-VEQF3D9W.png){width="250"} | ![image.png](../media/external/cdn.document360.io/image-JB81992L.png){width="250"} |
 
 > You can read more about working with masks in this article [Mask](/v1/docs/mask-2)
- 
+
 If the Layer object is in the Mesh state, it becomes possible to "Pin" masks to the Mesh object. In this case, when applying standard transformations to the Mesh object, the mask will change accordingly.
 
 ![image.png](../media/doc360/Images/image-E9KNPZSV.png){width="218"}
 
-| original object | unpinned | pinned |
-| --- | --- | --- |
-|![image.png](../media/doc360/Images/image-RUTFBIFQ.png){width="300"}|![image.png](../media/external/cdn.document360.io/image-WL0G9QFL.png){width="300"}|![image.png](../media/external/cdn.document360.io/image-KPBY576F.png){width="300"}|
-
+| original object                                                      | unpinned                                                                           | pinned                                                                             |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| ![image.png](../media/doc360/Images/image-RUTFBIFQ.png){width="300"} | ![image.png](../media/external/cdn.document360.io/image-WL0G9QFL.png){width="300"} | ![image.png](../media/external/cdn.document360.io/image-KPBY576F.png){width="300"} |
 
 #### Group
 
@@ -157,13 +155,12 @@ A group can contain other groups, which in turn can contain layers with non-tran
 
 ![image.png](../media/doc360/Images/image-64TO0XQY.png){width="239"}
 
-
 #### Ordering
 
 Using the Layers panel, you can easily change the order of objects. To change the position of an object within the document's object hierarchy, hover over the row in the Layers panel, press and hold the mouse button to grab the object, and then drag the object to a new position.
 
 Удерживайте клавишу {*⌥*} при перетаскивании объекта, чтобы создать его копию.
 
-| mouse press | drag | release |
-| --- | --- | --- |
-|![image.png](../media/doc360/Images/image-07GE1QT3.png){width="250"}|![image.png](../media/external/cdn.document360.io/image-J61AWF0T.png){width="250"}|![image.png](../media/external/cdn.document360.io/image-0XUBU438.png){width="250"}|
+| mouse press                                                          | drag                                                                               | release                                                                            |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| ![image.png](../media/doc360/Images/image-07GE1QT3.png){width="250"} | ![image.png](../media/external/cdn.document360.io/image-J61AWF0T.png){width="250"} | ![image.png](../media/external/cdn.document360.io/image-0XUBU438.png){width="250"} |

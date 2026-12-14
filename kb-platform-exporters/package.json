@@ -1,0 +1,11 @@
+{
+	"name": "vexy-kb-platform-exporters",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"test": "node --experimental-strip-types --test index.test.ts"
+	},
+	"dependencies": {
+		"fflate": "^0.8.3"
+	}
+}

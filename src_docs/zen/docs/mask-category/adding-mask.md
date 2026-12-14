@@ -9,12 +9,14 @@ To create and edit masks in Vexy Lines, you can use specialized tools such as th
 Select a layer in the Layers panel and use any of these tools from the toolbar:
 
 ![Brush tool](../media/doc360/Images/tool-mask-brush.svg) **Brush** {*B*}: Paint your mask freehand
+
 - Click and drag to paint white areas (showing your fill)
 - Hold {*⌥*} while painting to create black areas (hiding your fill)
 - Adjust brush size using the toolbar controls or hold {*⌃*} and drag
 - Use a small brush for detailed work and a large brush for covering broader areas
 
 ![Rectangle tool](../media/doc360/Images/tool-mask-rectangle.svg) **Rectangle** {*I*} Create rectangular masks
+
 - Click and drag to draw a rectangular mask
 - Hold {*⇧*} while dragging to create a perfect square
 - Single-click on an object to automatically detect and mask its rectangular shape
@@ -22,12 +24,14 @@ Select a layer in the Layers panel and use any of these tools from the toolbar:
 - Hold {*⌥*} while clicking to remove areas from your existing mask
 
 ![Ellipse tool](../media/doc360/Images/tool-mask-ellipse.svg) **Ellipse** {*O*}: Draw circular masks
+
 - Click and drag to create an elliptical mask
 - Hold {*⇧*} while dragging for a perfect circle
 - Single-click on a circular object to auto-detect its shape
 - Combine with {*⇧*} or {*⌥*} for adding to or subtracting from your mask
 
 ![Freeform tool](../media/doc360/Images/tool-mask-freeform.svg) **Freeform** {*S*}: Create custom mask shapes
+
 - Click points to create a custom shape
 - Close the shape to complete your mask
 - Single-click on complex objects to let Vexy Lines detect their shape

@@ -1,4 +1,6 @@
-After adding a source image to a group, you'll notice a small image icon appears next to the group in the Layers panel. 
+# Editing the Source Image
+
+After adding a source image to a group, you'll notice a small image icon appears next to the group in the Layers panel.
 
 ![image.png](../media/doc360/Images/image-Q19WN9J1.png){width="236"}
 
@@ -27,23 +29,21 @@ You can learn more about the View panel in the [View](vb://article/view-2) artic
 Ready for a different reference image? Here's how to swap it out:
 
 1. Select the group whose source image you want to change
-2. Either:
+1. Either:
    - Go to **Layer -> Replace Source** in the menu, or
    - Simply drag and drop a new image into Vexy Lines while your group is selected
-3. Position and adjust your new image as needed
-4. Once confirmed, your new image will replace the old one, and all fills in the group will update accordingly
-
-
-
+1. Position and adjust your new image as needed
+1. Once confirmed, your new image will replace the old one, and all fills in the group will update accordingly
 
 ### Removing the Source Image
 
 To remove a source image from a group:
 
 1. Select the image by clicking its icon in the Layers panel
-![image.png](../media/doc360/Images/image-Q19WN9J1.png){width="236"}
+   ![image.png](../media/doc360/Images/image-Q19WN9J1.png){width="236"}
 
-2. Then either:
+1. Then either:
+
    - Click the ![bin.svg](../media/doc360/Images/bin.svg) button in the Layers panel, or
    - Press the Delete (⌫) or Forward Delete (⌦) key on your keyboard
-![image.png](../media/doc360/Images/image-EHSZZEA5.png){width="236"}
+     ![image.png](../media/doc360/Images/image-EHSZZEA5.png){width="236"}

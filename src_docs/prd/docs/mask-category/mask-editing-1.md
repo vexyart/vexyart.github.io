@@ -1,7 +1,9 @@
+# Mask Editing
+
 You can easily modify the mask on your chosen **Layer**. Use tools like the **Brush**, **Rectangle**, **Ellipse**, and **Freeform** to draw new sections or erase unwanted areas.
 ![image.png](../media/doc360/Images/image-3FDMUCC6.png){width="518"}
 
-For more precise edits, utilize the **Editor** tool. 
+For more precise edits, utilize the **Editor** tool.
 
 Start by selecting a curve on the mask. You can choose multiple curves by holding down the {*⇧*} key while clicking. Once selected, you can drag individual or multiple points to adjust their positions.
 
@@ -23,7 +25,9 @@ Start by selecting a curve on the mask. You can choose multiple curves by holdin
 ![image.png](../media/doc360/Images/image-A347QJ7T.png){width="518"}
 
 ### Inverting Mask
+
 !!!2 Для инвертирования маски используйте меню **Layer -> Invert Mask**
-| mask: normal | mask: inverted|
-| --- | --- |
-|![image.png](../media/doc360/Images/image-FPYVJR3X.png){width="300"}|![image.png](../media/external/cdn.document360.io/image-V53D6N4K.png){width="300"}|
+
+| mask: normal                                                         | mask: inverted                                                                     |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| ![image.png](../media/doc360/Images/image-FPYVJR3X.png){width="300"} | ![image.png](../media/external/cdn.document360.io/image-V53D6N4K.png){width="300"} |

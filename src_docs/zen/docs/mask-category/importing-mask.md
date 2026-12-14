@@ -1,13 +1,15 @@
 Easily import a pre-designed mask using an SVG file.
 
 To do so, follow these steps:
-1. Navigate to **File -> Import -> Artwork** from the menu. 
-2. In the dialog box that appears, choose the SVG file you wish to import.
-3. Then, decide on the action you'd like to take:
+
+1. Navigate to **File -> Import -> Artwork** from the menu.
+1. In the dialog box that appears, choose the SVG file you wish to import.
+1. Then, decide on the action you'd like to take:
 
 If a specific Layer is selected:
-* **Replace Mask**: This will substitute the mask in the currently selected Layer.
-* **Add Mask**: This will append a new mask to the chosen Layer.
+
+- **Replace Mask**: This will substitute the mask in the currently selected Layer.
+- **Add Mask**: This will append a new mask to the chosen Layer.
 
 ![Image](../media/doc360/Images/image-EO4TYRD4.png){width="200"}
 

@@ -1,12 +1,14 @@
 #!/bin/bash
+# this_file: deploy.sh
 # Compilation and deployment pipeline for Vexy Lines Help Sites
 
 # Resolve script directory and root directory of the repository
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SOURCE_ZIP="${1:-private/vexy-lines-20260528-1720-restored.flumproj.zip}"
 
 echo "=== Step 1: Exporting flumproj source zip to Zensical and ProperDocs source folders ==="
 cd "$ROOT_DIR" || exit 1
-./flumproj2md --zip private/vexy-lines-20260528-1720.flumproj.zip --properdocs ./src_docs/prd/ --zensical ./src_docs/zen/
+./flumproj2md --zip "$SOURCE_ZIP" --properdocs ./src_docs/prd/ --zensical ./src_docs/zen/
 
 if [ $? -ne 0 ]; then
   echo "Error: flumproj2md conversion failed!"
@@ -30,7 +32,7 @@ mv site "$ROOT_DIR/docs/lines-zen"
 echo ""
 echo "=== Step 3: Compiling ProperDocs+MaterialX help portal ==="
 cd "$ROOT_DIR/src_docs/prd" || exit 1
-properdocs build --clean
+bash build.sh --clean
 
 if [ $? -ne 0 ]; then
   echo "Error: ProperDocs compilation failed!"

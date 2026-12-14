@@ -2,6 +2,7 @@
 .codegraph/
 .cursor/
 .omc/
+node_modules/
 
 __marimo__/
 __pycache__/

@@ -1,13 +1,10 @@
-
 The **ALIGN AND ARRANGE** section provides tools to precisely position and order your objects.
-
 
 ![image.png](../media/doc360/Images/image%28665%29.png){width="300"}
 
 ### Alignment
 
 The alignment tools help you organize objects based on their bounding boxes. When multiple objects are selected, alignment is relative to the group's bounding box. With a single object, alignment is based on the document boundaries.
-
 
 ![Align Right](../media/doc360/Images/align-right.svg) **Align Right**: Aligns selected objects to the right edge of the bounding box.
 
@@ -25,7 +22,6 @@ The alignment tools help you organize objects based on their bounding boxes. Whe
 
 These commands control the stacking order of objects within a group, determining which objects appear in front of or behind others.
 
-
 ![Move object down one position](../media/doc360/Images/send-backward.svg) **Move Backward**: Shifts the selected object one position down in the stacking order.
 
 ![Move object up one position](../media/doc360/Images/bring-forward.svg) **Move Forward**: Shifts the selected object one position up in the stacking order.
@@ -33,5 +29,3 @@ These commands control the stacking order of objects within a group, determining
 ![Make object the last in its group](../media/doc360/Images/send-back%281%29.svg) **Send to Back**: Places the selected object at the bottom of the stacking order.
 
 ![Make object the first in its group](../media/doc360/Images/bring-front.svg) **Bring to Front**: Places the selected object at the top of the stacking order.
-
-

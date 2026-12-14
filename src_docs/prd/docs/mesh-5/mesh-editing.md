@@ -1,4 +1,6 @@
-After adding a mesh to your layer, you can customize it to achieve your desired effect. 
+# Mesh Editing
+
+After adding a mesh to your layer, you can customize it to achieve your desired effect.
 
 ## Basic Editing
 
@@ -19,6 +21,7 @@ Use the **transformation tool** (⌘T) to transform selected edges by scaling, r
 You can add points to mesh edges using three methods:
 
 #### Using {*⌥*} Key
+
 Hold the {*⌥*} key and click where you want to add a point. On straight segments, this adds Bezier curve points. On curve segments, this adds a simple point at the clicked location.
 
 > **Note**: A point on an edge differs from a vertex. Vertices occur where horizontal and vertical edges intersect. Regular points can exist anywhere along an edge.
@@ -26,16 +29,18 @@ Hold the {*⌥*} key and click where you want to add a point. On straight segmen
 ![image.png](../media/doc360/Images/image-NS88O6HK.png){width="621"}
 
 #### Using Quick Add Buttons
+
 Click the {[+]} buttons that appear between points on your selected edge to add a new point between existing ones.
 
 ![image.png](../media/doc360/Images/image-VX5NJRQ1.png){width="621"}
 
 #### Using the Knife Tool
+
 For precise placement:
 
 1. Select the **Knife** tool from the tools panel
-2. Click on your edge where you want to add a point
-3. A new point will appear at the clicked location
+1. Click on your edge where you want to add a point
+1. A new point will appear at the clicked location
 
 ![image.png](../media/doc360/Images/image-RQ2WWTR7.png){width="621"}
 

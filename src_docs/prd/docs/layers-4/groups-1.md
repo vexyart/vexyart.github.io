@@ -1,3 +1,5 @@
+# Groups
+
 Groups are organizational containers that help you structure complex documents. Think of groups as folders that can hold layers, other groups, and source images.
 
 ![image.png](../media/doc360/Images/image-QI7LYWSB.png){width="285"}
@@ -5,11 +7,13 @@ Groups are organizational containers that help you structure complex documents. 
 ## What Groups Do
 
 A group can include:
+
 - Multiple layers containing your artwork
 - Other groups (sub-groups) for deeper organization
 - A source image to guide your work
 
 Groups make it easier to:
+
 - Organize related elements together
 - Control visibility of multiple layers at once
 - Apply source images to specific parts of your design

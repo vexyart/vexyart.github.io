@@ -1,4 +1,5 @@
 #!/bin/bash
+# this_file: flumproj2md
 
 # Resolve script directory
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -38,8 +39,8 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 
-# Change directory to apps/admin so Node ESM resolver finds monorepo dependencies (like fflate)
-cd "$SCRIPT_DIR/private/kb-platform/apps/admin" || exit 1
+# Dependencies belong to the standalone exporter package (npm ci there).
+cd "$SCRIPT_DIR/kb-platform-exporters" || exit 1
 
 # Execute node CLI using absolute paths
-node --experimental-strip-types "$SCRIPT_DIR/kb-platform-exporters/cli.ts" "${NEW_ARGS[@]}"
+exec node --experimental-strip-types "$SCRIPT_DIR/kb-platform-exporters/cli.ts" "${NEW_ARGS[@]}"
